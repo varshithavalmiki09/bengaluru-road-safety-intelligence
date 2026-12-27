@@ -155,7 +155,7 @@ def build_bengaluru_context_map() -> folium.Map:
     latest_c = crashes.loc[crashes["year"].idxmax()]
     latest_e = cf.loc[cf["year"].idxmax()]
 
-    m = folium.Map(location=BENGALURU_CENTER, zoom_start=11, tiles="CartoDB positron", control_scale=True)
+    m = folium.Map(location=BENGALURU_CENTER, zoom_start=11, tiles="OpenStreetMap", control_scale=True)
 
     # Validation bounding box rectangle (NOT crash pins!)
     bounds = [
@@ -210,7 +210,7 @@ def build_hotspot_map(
 ) -> folium.Map:
     """Render interactive Folium HeatMap + DBSCAN cluster centroids for user-uploaded geocoded data."""
     center = [float(clustered_df[lat_col].mean()), float(clustered_df[lon_col].mean())]
-    m = folium.Map(location=center, zoom_start=12, tiles="CartoDB positron", control_scale=True)
+    m = folium.Map(location=center, zoom_start=12, tiles="OpenStreetMap", control_scale=True)
 
     # Heatmap layer
     heat_data = clustered_df[[lat_col, lon_col]].values.tolist()
