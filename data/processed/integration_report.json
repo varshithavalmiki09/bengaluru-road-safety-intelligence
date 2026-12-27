@@ -1,0 +1,107 @@
+{
+  "join_key": "year (exact calendar year, integer)",
+  "matching_confidence": "100% deterministic exact key match on integer calendar year.",
+  "join_dimensions_unavailable": [
+    "geographic_area / ward",
+    "police_station",
+    "traffic_zone",
+    "latitude / longitude coordinates",
+    "date (month/day) across all datasets",
+    "hour_of_day / day_of_week"
+  ],
+  "table_coverage": {
+    "road_crashes": "2007–2025 (19 years)",
+    "cases_and_fines": "2011–2025 (15 years)",
+    "traffic_offences": "2018–2025 (8 years, 40 categories)",
+    "drink_and_drive_monthly": "2016–2018 (26 valid months; 2018 partial Jan–Feb)",
+    "integrated_annual_2011_2025": "15 rows",
+    "integrated_annual_2018_2025": "8 rows"
+  },
+  "reconciliation_mv_vs_offences_2018_2025": [
+    {
+      "year": 2018,
+      "mv_act_table_total": 8389647.0,
+      "offences_table_total": 8274663.0,
+      "diff_cases": 114984.0,
+      "pct_gap": 1.371
+    },
+    {
+      "year": 2019,
+      "mv_act_table_total": 7987919.0,
+      "offences_table_total": 7925134.0,
+      "diff_cases": 62785.0,
+      "pct_gap": 0.786
+    },
+    {
+      "year": 2020,
+      "mv_act_table_total": 8406182.0,
+      "offences_table_total": 8383737.0,
+      "diff_cases": 22445.0,
+      "pct_gap": 0.267
+    },
+    {
+      "year": 2021,
+      "mv_act_table_total": 9358135.0,
+      "offences_table_total": 9305857.0,
+      "diff_cases": 52278.0,
+      "pct_gap": 0.559
+    },
+    {
+      "year": 2022,
+      "mv_act_table_total": 10466410.0,
+      "offences_table_total": 10449571.0,
+      "diff_cases": 16839.0,
+      "pct_gap": 0.161
+    },
+    {
+      "year": 2023,
+      "mv_act_table_total": 9000358.0,
+      "offences_table_total": 8999379.0,
+      "diff_cases": 979.0,
+      "pct_gap": 0.011
+    },
+    {
+      "year": 2024,
+      "mv_act_table_total": 8290472.0,
+      "offences_table_total": 8288848.0,
+      "diff_cases": 1624.0,
+      "pct_gap": 0.02
+    },
+    {
+      "year": 2025,
+      "mv_act_table_total": 6989380.0,
+      "offences_table_total": 6988400.0,
+      "diff_cases": 980.0,
+      "pct_gap": 0.014
+    }
+  ],
+  "drink_drive_2018_note": "Only Jan–Feb 2018 exist in monthly Drink & Drive (12,277 cases) vs full-year 2018 Drunken driving (53,092 cases); partial-year vs full-year.",
+  "exploratory_correlations_non_causal": {
+    "total_cases_booked__vs__total_accidents": {
+      "n_years": 15,
+      "pearson_r": -0.35198872019677874,
+      "spearman_rho": -0.4642857142857142
+    },
+    "automation_case_share_pct__vs__total_accidents": {
+      "n_years": 15,
+      "pearson_r": -0.4740067439939722,
+      "spearman_rho": -0.5285714285714286
+    },
+    "automation_case_share_pct__vs__fatality_share_pct": {
+      "n_years": 15,
+      "pearson_r": 0.8130535408163082,
+      "spearman_rho": 0.782142857142857
+    },
+    "avg_fine_per_case_inr__vs__total_accidents": {
+      "n_years": 15,
+      "pearson_r": -0.1834127776641855,
+      "spearman_rho": -0.3285714285714285
+    },
+    "avg_fine_per_case_inr__vs__persons_killed": {
+      "n_years": 15,
+      "pearson_r": 0.4582290182149404,
+      "spearman_rho": 0.21071428571428572
+    }
+  },
+  "causal_disclaimer": "Correlations between annual enforcement totals/fines and annual crash totals reflect concurrent trends, reporting changes, automation rollout, and COVID-19 disruption — they MUST NOT be interpreted as causal effects."
+}

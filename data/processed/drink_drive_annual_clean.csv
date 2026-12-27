@@ -1,0 +1,4 @@
+year,months_reported,drink_drive_cases_monthly_sum,monthly_mean,monthly_max,monthly_min,is_complete_year
+2016,12,58928.0,4910.666666666667,6666.0,1829.0,True
+2017,12,73741.0,6145.083333333333,10517.0,3405.0,True
+2018,2,12277.0,6138.5,7022.0,5255.0,False

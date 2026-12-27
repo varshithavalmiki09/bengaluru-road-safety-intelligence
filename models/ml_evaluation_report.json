@@ -1,0 +1,1011 @@
+{
+  "random_seed": 42,
+  "model_a_severity_classification": {
+    "task_note": "Incident-level severity classification is unsupported because raw files are city-level annual aggregates (no individual crash records). Strongest valid alternative: predicting whether annual fatality share rises YoY using strictly backward-looking lag features.",
+    "target_definition": "Binary: annual fatality share increased vs. previous year (1 = increase, 0 = decrease/flat)",
+    "n_samples": 17,
+    "class_balance": {
+      "class_0_decrease_or_flat": 5,
+      "class_1_increase": 12
+    },
+    "validation_scheme": "Leave-One-Out Cross-Validation (LOOCV) — appropriate for ultra-small annual dataset (N=17)",
+    "features": [
+      "lag1_total_accidents",
+      "lag1_fatal_accidents",
+      "lag1_fatality_share_pct",
+      "lag2_fatality_share_pct",
+      "roll2_total_accidents",
+      "roll2_fatality_share_pct",
+      "prev_yoy_total_pct",
+      "year_index",
+      "is_covid_year_num"
+    ],
+    "best_model": "Logistic Regression",
+    "models": {
+      "Dummy (Most Frequent)": {
+        "accuracy": 0.7059,
+        "precision_macro": 0.3529,
+        "recall_macro": 0.5,
+        "recall_class_0": 0.0,
+        "recall_class_1": 1.0,
+        "macro_f1": 0.4138,
+        "roc_auc": null,
+        "confusion_matrix": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      },
+      "Logistic Regression": {
+        "accuracy": 0.7647,
+        "precision_macro": 0.7167,
+        "recall_macro": 0.7167,
+        "recall_class_0": 0.6,
+        "recall_class_1": 0.8333,
+        "macro_f1": 0.7167,
+        "roc_auc": 0.6833,
+        "confusion_matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            10
+          ]
+        ]
+      },
+      "Decision Tree": {
+        "accuracy": 0.6471,
+        "precision_macro": 0.6597,
+        "recall_macro": 0.6917,
+        "recall_class_0": 0.8,
+        "recall_class_1": 0.5833,
+        "macro_f1": 0.6357,
+        "roc_auc": 0.725,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 0.4706,
+        "precision_macro": 0.3077,
+        "recall_macro": 0.3333,
+        "recall_class_0": 0.0,
+        "recall_class_1": 0.6667,
+        "macro_f1": 0.32,
+        "roc_auc": 0.3167,
+        "confusion_matrix": [
+          [
+            0,
+            5
+          ],
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "XGBoost": {
+        "accuracy": 0.5882,
+        "precision_macro": 0.3333,
+        "recall_macro": 0.4167,
+        "recall_class_0": 0.0,
+        "recall_class_1": 0.8333,
+        "macro_f1": 0.3704,
+        "roc_auc": 0.5167,
+        "confusion_matrix": [
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            10
+          ]
+        ]
+      }
+    },
+    "best_model_feature_importance": {
+      "lag1_fatal_accidents": 0.7583,
+      "is_covid_year_num": 0.3924,
+      "lag1_fatality_share_pct": 0.387,
+      "roll2_fatality_share_pct": 0.2056,
+      "prev_yoy_total_pct": 0.1636,
+      "year_index": 0.1546,
+      "roll2_total_accidents": 0.1232,
+      "lag1_total_accidents": 0.0692,
+      "lag2_fatality_share_pct": 0.004
+    },
+    "small_sample_warning": "With only 17 annual observations, cross-validation metrics have high variance. Treat this model as an exploratory portfolio benchmark, NOT a production safety classifier."
+  },
+  "model_b_geospatial_dbscan": {
+    "status": "pipeline_ready_awaiting_coordinates",
+    "reason": "Supplied raw CSVs are city-level aggregates with no latitude/longitude or police station boundaries. No coordinates were fabricated.",
+    "implementation": "src/geospatial/spatial_clustering.py (Haversine DBSCAN + Bengaluru bbox validator + k-distance eps estimator)",
+    "interactive_support": "Dashboard Page 4 allows uploading any geocoded Bengaluru CSV for instant DBSCAN hotspot clustering & Folium HeatMap."
+  },
+  "model_c_segmentation": {
+    "offence_segmentation": {
+      "n_offences": 40,
+      "features": [
+        "log10_total_cases",
+        "overall_share_pct",
+        "cv_volatility",
+        "norm_trend_slope",
+        "retention_2023_vs_2022",
+        "years_reported"
+      ],
+      "k_evaluation": [
+        {
+          "k": 2,
+          "silhouette": 0.3489,
+          "inertia": 148.55
+        },
+        {
+          "k": 3,
+          "silhouette": 0.3701,
+          "inertia": 106.32
+        },
+        {
+          "k": 4,
+          "silhouette": 0.3786,
+          "inertia": 80.87
+        },
+        {
+          "k": 5,
+          "silhouette": 0.3641,
+          "inertia": 59.12
+        },
+        {
+          "k": 6,
+          "silhouette": 0.3612,
+          "inertia": 48.62
+        }
+      ],
+      "best_k_by_silhouette": 4,
+      "chosen_k": 4,
+      "chosen_silhouette": 0.3786,
+      "pca_explained_variance_ratio": [
+        0.5404,
+        0.143
+      ],
+      "clusters": [
+        {
+          "cluster_id": 3,
+          "cluster_label": "Dominant Automated Core",
+          "offence_count": 4,
+          "total_cases_sum": 52834198.0,
+          "share_of_all_cases_pct": 77.0,
+          "avg_cv_volatility": 0.264,
+          "avg_norm_trend_slope": 0.01,
+          "avg_retention_2023_vs_2022": 1.241,
+          "avg_years_reported": 8.0,
+          "example_offences": [
+            "Rider- without Helmet",
+            "Pillion Rider- without Helmet",
+            "Wrong parking",
+            "Jumping traffic signal"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "cluster_label": "Steeply Declining Offences",
+          "offence_count": 21,
+          "total_cases_sum": 11776131.0,
+          "share_of_all_cases_pct": 17.16,
+          "avg_cv_volatility": 0.797,
+          "avg_norm_trend_slope": -0.176,
+          "avg_retention_2023_vs_2022": 0.37,
+          "avg_years_reported": 8.0,
+          "example_offences": [
+            "No Entry",
+            "Def. reg. no. plate",
+            "Using Mobile phone",
+            "Triple riding"
+          ]
+        },
+        {
+          "cluster_id": 0,
+          "cluster_label": "Growing / Resilient Offences",
+          "offence_count": 1,
+          "total_cases_sum": 2907951.0,
+          "share_of_all_cases_pct": 4.24,
+          "avg_cv_volatility": 0.713,
+          "avg_norm_trend_slope": 0.22,
+          "avg_retention_2023_vs_2022": 6.544,
+          "avg_years_reported": 8.0,
+          "example_offences": [
+            "Without Safety belt"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "cluster_label": "2023-Unreported / Manual-Sensitive",
+          "offence_count": 14,
+          "total_cases_sum": 1097309.0,
+          "share_of_all_cases_pct": 1.6,
+          "avg_cv_volatility": 1.148,
+          "avg_norm_trend_slope": -0.376,
+          "avg_retention_2023_vs_2022": 0.002,
+          "avg_years_reported": 5.93,
+          "example_offences": [
+            "Lane discipline",
+            "Black film",
+            "Carrying excess passenger in goods vehicles",
+            "Not produced documents"
+          ]
+        }
+      ]
+    },
+    "enforcement_regime_clustering": {
+      "n_years": 15,
+      "features": [
+        "automation_case_share_pct",
+        "mv_act_case_share_pct",
+        "towing_case_share_pct",
+        "avg_fine_per_case_inr",
+        "total_cases_booked"
+      ],
+      "k": 3,
+      "silhouette": 0.4463,
+      "regimes": [
+        {
+          "regime_label": "ITMS Automation Era",
+          "years": [
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ],
+          "avg_automation_share_pct": 88.22,
+          "avg_fine_per_case_inr": 186.28,
+          "avg_total_cases": 8751823.0
+        },
+        {
+          "regime_label": "Manual-Dominant Era",
+          "years": [
+            2011
+          ],
+          "avg_automation_share_pct": 4.74,
+          "avg_fine_per_case_inr": 145.49,
+          "avg_total_cases": 3475474.0
+        },
+        {
+          "regime_label": "Transition / Hybrid Era",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ],
+          "avg_automation_share_pct": 38.85,
+          "avg_fine_per_case_inr": 97.63,
+          "avg_total_cases": 7681575.0
+        }
+      ]
+    }
+  },
+  "model_d_anomaly_detection": {
+    "disclaimer": "Detected statistical anomalies reflect unusual shifts in recorded enforcement or crash figures (e.g., policy changes, ITMS rollout, Lok Adalat fine drives, COVID-19 lockdowns, reporting gaps). They are NOT confirmed illegal activity or proof of causation.",
+    "annual_anomalies_flagged": 3,
+    "annual_flagged_years": [
+      2016,
+      2017,
+      2025
+    ],
+    "offence_yoy_evaluated_rows": 238,
+    "offence_yoy_anomalies_flagged": 12,
+    "drink_drive_months_flagged": 6,
+    "top_anomalies": [
+      {
+        "dataset": "Annual Integrated (2011–2025)",
+        "entity": "Year 2016",
+        "year": 2016,
+        "metric": "Crashes YoY=55.5% | Fines=67.0 Cr | AvgFine=INR 73",
+        "score": 0.579,
+        "method": "Isolation Forest"
+      },
+      {
+        "dataset": "Annual Integrated (2011–2025)",
+        "entity": "Year 2017",
+        "year": 2017,
+        "metric": "Crashes YoY=-32.5% | Fines=112.4 Cr | AvgFine=INR 110",
+        "score": 0.5154,
+        "method": "Isolation Forest"
+      },
+      {
+        "dataset": "Annual Integrated (2011–2025)",
+        "entity": "Year 2025",
+        "year": 2025,
+        "metric": "Crashes YoY=2.6% | Fines=258.2 Cr | AvgFine=INR 369",
+        "score": 0.6199,
+        "method": "Isolation Forest"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "HTV prohibited (2025)",
+        "year": 2025,
+        "metric": "Cases=23,682 | YoY=+2827.3% | z=48.16",
+        "score": 0.7892,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Others (2025)",
+        "year": 2025,
+        "metric": "Cases=301,142 | YoY=+1810.2% | z=30.93",
+        "score": 0.7325,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Without Safety belt (2023)",
+        "year": 2023,
+        "metric": "Cases=804,489 | YoY=+554.4% | z=9.65",
+        "score": 0.6829,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Over speeding (2024)",
+        "year": 2024,
+        "metric": "Cases=40,890 | YoY=+1698.2% | z=29.03",
+        "score": 0.6816,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Rider- without Helmet (2023)",
+        "year": 2023,
+        "metric": "Cases=4,015,729 | YoY=-8.6% | z=0.12",
+        "score": 0.6677,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Rider- without Helmet (2020)",
+        "year": 2020,
+        "metric": "Cases=3,184,367 | YoY=+56.4% | z=1.22",
+        "score": 0.6493,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Rider- without Helmet (2022)",
+        "year": 2022,
+        "metric": "Cases=4,392,381 | YoY=+12.6% | z=0.48",
+        "score": 0.6207,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Rider- without Helmet (2021)",
+        "year": 2021,
+        "metric": "Cases=3,900,651 | YoY=+22.5% | z=0.64",
+        "score": 0.619,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "HTV prohibited (2022)",
+        "year": 2022,
+        "metric": "Cases=9,413 | YoY=+1132.1% | z=19.44",
+        "score": 0.6186,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Rider- without Helmet (2024)",
+        "year": 2024,
+        "metric": "Cases=3,191,814 | YoY=-20.5% | z=-0.08",
+        "score": 0.6179,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Over taking by left (2019)",
+        "year": 2019,
+        "metric": "Cases=43,469 | YoY=+946.4% | z=16.30",
+        "score": 0.615,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Traffic Offences YoY (2018–2025)",
+        "entity": "Jumping traffic signal (2023)",
+        "year": 2023,
+        "metric": "Cases=1,088,276 | YoY=+158.8% | z=2.95",
+        "score": 0.6033,
+        "method": "Isolation Forest + MAD Z"
+      },
+      {
+        "dataset": "Drink & Drive Monthly (2016–2018)",
+        "entity": "April 2016",
+        "year": 2016,
+        "metric": "Cases=3,434 | Robust Z=-2.09",
+        "score": 2.09,
+        "method": "Robust MAD Z-Score (|z|>=2)"
+      },
+      {
+        "dataset": "Drink & Drive Monthly (2016–2018)",
+        "entity": "May 2016",
+        "year": 2016,
+        "metric": "Cases=1,829 | Robust Z=-3.68",
+        "score": 3.68,
+        "method": "Robust MAD Z-Score (|z|>=2)"
+      },
+      {
+        "dataset": "Drink & Drive Monthly (2016–2018)",
+        "entity": "June 2016",
+        "year": 2016,
+        "metric": "Cases=2,482 | Robust Z=-3.03",
+        "score": 3.03,
+        "method": "Robust MAD Z-Score (|z|>=2)"
+      },
+      {
+        "dataset": "Drink & Drive Monthly (2016–2018)",
+        "entity": "January 2017",
+        "year": 2017,
+        "metric": "Cases=3,405 | Robust Z=-2.12",
+        "score": 2.12,
+        "method": "Robust MAD Z-Score (|z|>=2)"
+      },
+      {
+        "dataset": "Drink & Drive Monthly (2016–2018)",
+        "entity": "November 2017",
+        "year": 2017,
+        "metric": "Cases=7,798 | Robust Z=+2.22",
+        "score": 2.22,
+        "method": "Robust MAD Z-Score (|z|>=2)"
+      }
+    ]
+  },
+  "model_e_forecasting": {
+    "note": "Chronological expanding-window 1-step-ahead validation on annual totals. Due to N=19 annual observations (and COVID-19 break in 2020–2021), prediction intervals are wide and forecasts are indicative trend projections only.",
+    "total_accidents": {
+      "train_period": "2007–2021",
+      "walk_forward_test_years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "best_model": "Ridge (Lags 1–2)",
+      "models": {
+        "Naive (Last Value)": {
+          "mae": 522.5,
+          "rmse": 662.45,
+          "mape_pct": 11.48,
+          "test_actuals": [
+            3822.0,
+            4974.0,
+            4769.0,
+            4893.0
+          ],
+          "test_preds": [
+            3213.0,
+            3822.0,
+            4974.0,
+            4769.0
+          ]
+        },
+        "Drift (Avg Slope)": {
+          "mae": 697.54,
+          "rmse": 895.36,
+          "mape_pct": 15.54,
+          "test_actuals": [
+            3822.0,
+            4974.0,
+            4769.0,
+            4893.0
+          ],
+          "test_preds": [
+            2840.6,
+            3515.1,
+            4758.2,
+            4553.9
+          ]
+        },
+        "Moving Avg (3-yr)": {
+          "mae": 699.33,
+          "rmse": 886.03,
+          "mape_pct": 14.42,
+          "test_actuals": [
+            3822.0,
+            4974.0,
+            4769.0,
+            4893.0
+          ],
+          "test_preds": [
+            3712.3,
+            3423.7,
+            4003.0,
+            4521.7
+          ]
+        },
+        "Linear Trend": {
+          "mae": 1333.92,
+          "rmse": 1421.57,
+          "mape_pct": 28.05,
+          "test_actuals": [
+            3822.0,
+            4974.0,
+            4769.0,
+            4893.0
+          ],
+          "test_preds": [
+            3305.0,
+            3143.5,
+            3294.8,
+            3379.0
+          ]
+        },
+        "Holt Linear Trend": {
+          "mae": 1336.51,
+          "rmse": 1440.37,
+          "mape_pct": 27.97,
+          "test_actuals": [
+            3822.0,
+            4974.0,
+            4769.0,
+            4893.0
+          ],
+          "test_preds": [
+            3400.1,
+            3203.0,
+            3273.3,
+            3235.6
+          ]
+        },
+        "Ridge (Lags 1–2)": {
+          "mae": 388.78,
+          "rmse": 577.79,
+          "mape_pct": 8.31,
+          "test_actuals": [
+            3822.0,
+            4974.0,
+            4769.0,
+            4893.0
+          ],
+          "test_preds": [
+            3508.2,
+            3866.3,
+            4723.5,
+            4804.9
+          ]
+        }
+      },
+      "forecast_3yr": [
+        {
+          "year": 2026,
+          "forecast": 4836.1,
+          "lower_95": 3868.8,
+          "upper_95": 5803.4
+        },
+        {
+          "year": 2027,
+          "forecast": 4828.8,
+          "lower_95": 3460.8,
+          "upper_95": 6196.8
+        },
+        {
+          "year": 2028,
+          "forecast": 4817.6,
+          "lower_95": 3142.1,
+          "upper_95": 6493.0
+        }
+      ],
+      "residual_std_estimate": 493.53
+    },
+    "fatal_accidents": {
+      "train_period": "2007–2021",
+      "walk_forward_test_years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "best_model": "Naive (Last Value)",
+      "models": {
+        "Naive (Last Value)": {
+          "mae": 75.0,
+          "rmse": 93.42,
+          "mape_pct": 9.18,
+          "test_actuals": [
+            752.0,
+            882.0,
+            869.0,
+            843.0
+          ],
+          "test_preds": [
+            621.0,
+            752.0,
+            882.0,
+            869.0
+          ]
+        },
+        "Drift (Avg Slope)": {
+          "mae": 81.95,
+          "rmse": 106.26,
+          "mape_pct": 10.08,
+          "test_actuals": [
+            752.0,
+            882.0,
+            869.0,
+            843.0
+          ],
+          "test_preds": [
+            597.0,
+            738.3,
+            877.3,
+            863.8
+          ]
+        },
+        "Moving Avg (3-yr)": {
+          "mae": 108.17,
+          "rmse": 131.31,
+          "mape_pct": 12.76,
+          "test_actuals": [
+            752.0,
+            882.0,
+            869.0,
+            843.0
+          ],
+          "test_preds": [
+            662.3,
+            665.0,
+            751.7,
+            834.3
+          ]
+        },
+        "Linear Trend": {
+          "mae": 188.52,
+          "rmse": 194.57,
+          "mape_pct": 22.39,
+          "test_actuals": [
+            752.0,
+            882.0,
+            869.0,
+            843.0
+          ],
+          "test_preds": [
+            598.9,
+            620.3,
+            668.3,
+            704.5
+          ]
+        },
+        "Holt Linear Trend": {
+          "mae": 139.85,
+          "rmse": 160.32,
+          "mape_pct": 16.73,
+          "test_actuals": [
+            752.0,
+            882.0,
+            869.0,
+            843.0
+          ],
+          "test_preds": [
+            599.0,
+            619.2,
+            793.4,
+            911.0
+          ]
+        },
+        "Ridge (Lags 1–2)": {
+          "mae": 111.21,
+          "rmse": 120.5,
+          "mape_pct": 13.16,
+          "test_actuals": [
+            752.0,
+            882.0,
+            869.0,
+            843.0
+          ],
+          "test_preds": [
+            666.6,
+            692.7,
+            768.4,
+            773.4
+          ]
+        }
+      },
+      "forecast_3yr": [
+        {
+          "year": 2026,
+          "forecast": 843.0,
+          "lower_95": 672.9,
+          "upper_95": 1013.1
+        },
+        {
+          "year": 2027,
+          "forecast": 843.0,
+          "lower_95": 602.5,
+          "upper_95": 1083.5
+        },
+        {
+          "year": 2028,
+          "forecast": 843.0,
+          "lower_95": 548.4,
+          "upper_95": 1137.6
+        }
+      ],
+      "residual_std_estimate": 86.77
+    },
+    "persons_killed": {
+      "train_period": "2007–2021",
+      "walk_forward_test_years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "best_model": "Naive (Last Value)",
+      "models": {
+        "Naive (Last Value)": {
+          "mae": 72.0,
+          "rmse": 91.49,
+          "mape_pct": 8.52,
+          "test_actuals": [
+            772.0,
+            910.0,
+            894.0,
+            878.0
+          ],
+          "test_preds": [
+            654.0,
+            772.0,
+            910.0,
+            894.0
+          ]
+        },
+        "Drift (Avg Slope)": {
+          "mae": 78.93,
+          "rmse": 104.06,
+          "mape_pct": 9.38,
+          "test_actuals": [
+            772.0,
+            910.0,
+            894.0,
+            878.0
+          ],
+          "test_preds": [
+            630.6,
+            758.1,
+            905.6,
+            888.9
+          ]
+        },
+        "Moving Avg (3-yr)": {
+          "mae": 109.17,
+          "rmse": 130.89,
+          "mape_pct": 12.48,
+          "test_actuals": [
+            772.0,
+            910.0,
+            894.0,
+            878.0
+          ],
+          "test_preds": [
+            689.0,
+            691.0,
+            778.7,
+            858.7
+          ]
+        },
+        "Linear Trend": {
+          "mae": 188.47,
+          "rmse": 194.56,
+          "mape_pct": 21.67,
+          "test_actuals": [
+            772.0,
+            910.0,
+            894.0,
+            878.0
+          ],
+          "test_preds": [
+            627.7,
+            646.8,
+            695.0,
+            730.6
+          ]
+        },
+        "Holt Linear Trend": {
+          "mae": 135.45,
+          "rmse": 157.57,
+          "mape_pct": 15.69,
+          "test_actuals": [
+            772.0,
+            910.0,
+            894.0,
+            878.0
+          ],
+          "test_preds": [
+            627.7,
+            647.1,
+            814.0,
+            932.6
+          ]
+        },
+        "Ridge (Lags 1–2)": {
+          "mae": 112.56,
+          "rmse": 121.75,
+          "mape_pct": 12.88,
+          "test_actuals": [
+            772.0,
+            910.0,
+            894.0,
+            878.0
+          ],
+          "test_preds": [
+            694.7,
+            719.2,
+            790.4,
+            799.5
+          ]
+        }
+      },
+      "forecast_3yr": [
+        {
+          "year": 2026,
+          "forecast": 878.0,
+          "lower_95": 714.3,
+          "upper_95": 1041.7
+        },
+        {
+          "year": 2027,
+          "forecast": 878.0,
+          "lower_95": 646.4,
+          "upper_95": 1109.6
+        },
+        {
+          "year": 2028,
+          "forecast": 878.0,
+          "lower_95": 594.4,
+          "upper_95": 1161.6
+        }
+      ],
+      "residual_std_estimate": 83.54
+    },
+    "total_cases_booked": {
+      "train_period": "2011–2022",
+      "walk_forward_test_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "best_model": "Naive (Last Value)",
+      "models": {
+        "Naive (Last Value)": {
+          "mae": 1159010.0,
+          "rmse": 1203617.74,
+          "mape_pct": 14.49,
+          "test_actuals": [
+            9000358.0,
+            8290472.0,
+            6989380.0
+          ],
+          "test_preds": [
+            10466410.0,
+            9000358.0,
+            8290472.0
+          ]
+        },
+        "Drift (Avg Slope)": {
+          "mae": 1647787.03,
+          "rmse": 1691163.97,
+          "mape_pct": 20.46,
+          "test_actuals": [
+            9000358.0,
+            8290472.0,
+            6989380.0
+          ],
+          "test_preds": [
+            11101949.6,
+            9460765.0,
+            8660856.5
+          ]
+        },
+        "Moving Avg (3-yr)": {
+          "mae": 1330248.89,
+          "rmse": 1530359.25,
+          "mape_pct": 17.61,
+          "test_actuals": [
+            9000358.0,
+            8290472.0,
+            6989380.0
+          ],
+          "test_preds": [
+            9410242.3,
+            9608301.0,
+            9252413.3
+          ]
+        },
+        "Linear Trend": {
+          "mae": 2700803.59,
+          "rmse": 2779590.74,
+          "mape_pct": 34.62,
+          "test_actuals": [
+            9000358.0,
+            8290472.0,
+            6989380.0
+          ],
+          "test_preds": [
+            10971157.4,
+            10858284.3,
+            10553179.0
+          ]
+        },
+        "Holt Linear Trend": {
+          "mae": 1819872.6,
+          "rmse": 1822488.37,
+          "mape_pct": 22.72,
+          "test_actuals": [
+            9000358.0,
+            8290472.0,
+            6989380.0
+          ],
+          "test_preds": [
+            10926424.1,
+            9980870.1,
+            8832533.7
+          ]
+        },
+        "Ridge (Lags 1–2)": {
+          "mae": 1182744.86,
+          "rmse": 1210762.85,
+          "mape_pct": 15.0,
+          "test_actuals": [
+            9000358.0,
+            8290472.0,
+            6989380.0
+          ],
+          "test_preds": [
+            10201508.2,
+            9147252.7,
+            8479683.7
+          ]
+        }
+      },
+      "forecast_3yr": [
+        {
+          "year": 2026,
+          "forecast": 6989380.0,
+          "lower_95": 6210080.4,
+          "upper_95": 7768679.6
+        },
+        {
+          "year": 2027,
+          "forecast": 6989380.0,
+          "lower_95": 5887283.9,
+          "upper_95": 8091476.1
+        },
+        {
+          "year": 2028,
+          "forecast": 6989380.0,
+          "lower_95": 5639593.5,
+          "upper_95": 8339166.5
+        }
+      ],
+      "residual_std_estimate": 397601.84
+    }
+  }
+}

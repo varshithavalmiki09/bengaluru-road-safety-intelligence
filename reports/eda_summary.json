@@ -1,0 +1,535 @@
+{
+  "road_crashes": {
+    "years_covered": "2007–2025 (19 years)",
+    "cumulative_total_accidents": 102925,
+    "cumulative_fatal_accidents": 14360,
+    "cumulative_non_fatal_accidents": 88565,
+    "cumulative_persons_killed": 14904,
+    "overall_fatality_share_pct": 13.951906728200145,
+    "mean_annual_accidents": 5417.105263157895,
+    "mean_annual_fatal": 755.7894736842105,
+    "mean_annual_killed": 784.421052631579,
+    "peak_total_year": {
+      "year": 2007,
+      "value": 8426
+    },
+    "lowest_total_year": {
+      "year": 2021,
+      "value": 3213
+    },
+    "peak_fatal_year": {
+      "year": 2007,
+      "value": 957
+    },
+    "lowest_fatal_year": {
+      "year": 2017,
+      "value": 609
+    },
+    "peak_killed_year": {
+      "year": 2007,
+      "value": 981
+    },
+    "latest_year": {
+      "year": 2025,
+      "total": 4893,
+      "fatal": 843,
+      "non_fatal": 4050,
+      "killed": 878,
+      "fatality_share_pct": 17.22869405272839
+    },
+    "earliest_vs_latest_total_pct_change": -41.92974127699976,
+    "earliest_vs_latest_fatal_pct_change": -11.912225705329153,
+    "fatality_share_range_pct": [
+      10.045297095656808,
+      19.67556253270539
+    ],
+    "period_means": {
+      "pre_covid_2017_2019_total": 4787.666666666667,
+      "pre_covid_2017_2019_fatal": 671.3333333333334,
+      "covid_2020_2021_total": 3224.5,
+      "covid_2020_2021_fatal": 621.5,
+      "post_covid_2022_2025_total": 4614.5,
+      "post_covid_2022_2025_fatal": 836.5
+    },
+    "monotonic_trend_tests": {
+      "total_accidents_vs_year": {
+        "spearman_rho": -0.7964912280701755,
+        "p_value": 4.490979716030268e-05
+      },
+      "fatality_share_pct_vs_year": {
+        "spearman_rho": 0.8070175438596491,
+        "p_value": 2.9715374434787916e-05
+      }
+    }
+  },
+  "enforcement_cases_fines": {
+    "years_covered": "2011–2025 (15 years)",
+    "cumulative_cases_booked": 117439012.0,
+    "cumulative_fines_inr": 15954679187.0,
+    "cumulative_fines_crores_inr": 1595.4679187,
+    "cumulative_automation_cases": 70818510.0,
+    "cumulative_mv_act_cases": 45506332.0,
+    "cumulative_towing_cases": 1042395.0,
+    "peak_cases_year": {
+      "year": 2022,
+      "value": 10466410.0
+    },
+    "peak_fines_year": {
+      "year": 2025,
+      "inr": 2581669480.0,
+      "crores_inr": 258.166948
+    },
+    "automation_shift": {
+      "year_2011_share_pct": 4.7358144529350525,
+      "peak_share_year": 2023,
+      "peak_share_pct": 97.19296721308196,
+      "year_2025_share_pct": 87.83136701681694
+    },
+    "avg_fine_per_case_2011_inr": 145.49426207763315,
+    "avg_fine_per_case_2025_inr": 369.3703132466685,
+    "avg_fine_multiple_2011_to_2025": 2.5387276994441135,
+    "towing_zero_from_2023": true
+  },
+  "traffic_offences": {
+    "years_covered": "2018–2025 (8 years)",
+    "distinct_offence_types": 40,
+    "total_recorded_offence_cases": 68615589.0,
+    "top5_concentration_pct": 81.23831597510589,
+    "top10_offences": [
+      {
+        "offence_type": "Rider- without Helmet",
+        "cases": 24401960.0,
+        "share_pct": 35.56328868648202
+      },
+      {
+        "offence_type": "Pillion Rider- without Helmet",
+        "cases": 14056994.0,
+        "share_pct": 20.48658942503576
+      },
+      {
+        "offence_type": "Wrong parking",
+        "cases": 8111182.0,
+        "share_pct": 11.821194160411565
+      },
+      {
+        "offence_type": "Jumping traffic signal",
+        "cases": 6264062.0,
+        "share_pct": 9.129211147630024
+      },
+      {
+        "offence_type": "Without Safety belt",
+        "cases": 2907951.0,
+        "share_pct": 4.238032555546525
+      },
+      {
+        "offence_type": "No Entry",
+        "cases": 2683232.0,
+        "share_pct": 3.910528262025121
+      },
+      {
+        "offence_type": "Def. reg. no. plate",
+        "cases": 2324209.0,
+        "share_pct": 3.3872900223883526
+      },
+      {
+        "offence_type": "Using Mobile phone",
+        "cases": 1233354.0,
+        "share_pct": 1.7974836592891448
+      },
+      {
+        "offence_type": "Triple riding",
+        "cases": 920827.0,
+        "share_pct": 1.3420084465062305
+      },
+      {
+        "offence_type": "Others",
+        "cases": 767923.0,
+        "share_pct": 1.1191669578177053
+      }
+    ],
+    "by_category": [
+      {
+        "offence_category": "Helmet & Protective Gear",
+        "cases": 41366905.0,
+        "share_pct": 60.2879106670643
+      },
+      {
+        "offence_category": "Signal & Entry Control",
+        "cases": 9846724.0,
+        "share_pct": 14.350563980438904
+      },
+      {
+        "offence_category": "Parking Violations",
+        "cases": 9007839.0,
+        "share_pct": 13.127977375520306
+      },
+      {
+        "offence_category": "Documentation & Equipment",
+        "cases": 3583329.0,
+        "share_pct": 5.222324915115135
+      },
+      {
+        "offence_category": "Dangerous & Impaired Driving",
+        "cases": 2971520.0,
+        "share_pct": 4.330677683171968
+      },
+      {
+        "offence_category": "Loading & Passenger Violations",
+        "cases": 934268.0,
+        "share_pct": 1.3615972895022441
+      },
+      {
+        "offence_category": "Other Offences",
+        "cases": 767923.0,
+        "share_pct": 1.1191669578177053
+      },
+      {
+        "offence_category": "Commercial & Fare Violations",
+        "cases": 137081.0,
+        "share_pct": 0.1997811313694327
+      }
+    ],
+    "missing_cells_2023": 13,
+    "missing_cells_2025": 13
+  },
+  "drink_and_drive_monthly": {
+    "observed_months": 26,
+    "total_observed_cases": 144946.0,
+    "sum_2016": 58928.0,
+    "sum_2017": 73741.0,
+    "sum_2018_jan_feb_only": 12277.0,
+    "yoy_2016_to_2017_pct": 25.137455878360033,
+    "peak_month_observed": {
+      "year": 2017,
+      "month": "December",
+      "cases": 10517.0
+    },
+    "lowest_month_observed": {
+      "year": 2016,
+      "month": "May",
+      "cases": 1829.0
+    },
+    "avg_by_month_2016_2017": [
+      {
+        "month": "December",
+        "cases": 8591.5
+      },
+      {
+        "month": "July",
+        "cases": 6504.5
+      },
+      {
+        "month": "November",
+        "cases": 6435.5
+      },
+      {
+        "month": "March",
+        "cases": 5931.0
+      },
+      {
+        "month": "September",
+        "cases": 5840.0
+      },
+      {
+        "month": "August",
+        "cases": 5695.5
+      },
+      {
+        "month": "October",
+        "cases": 5592.5
+      },
+      {
+        "month": "April",
+        "cases": 5099.0
+      },
+      {
+        "month": "February",
+        "cases": 4842.0
+      },
+      {
+        "month": "June",
+        "cases": 4357.0
+      },
+      {
+        "month": "January",
+        "cases": 4197.5
+      },
+      {
+        "month": "May",
+        "cases": 3248.5
+      }
+    ],
+    "avg_by_season_2016_2017": [
+      {
+        "season": "Post-Monsoon",
+        "cases": 6014.0
+      },
+      {
+        "season": "Winter",
+        "cases": 5877.0
+      },
+      {
+        "season": "Monsoon",
+        "cases": 5599.25
+      },
+      {
+        "season": "Summer",
+        "cases": 4759.5
+      }
+    ]
+  },
+  "combined_correlations_pearson": {
+    "total_accidents": {
+      "total_accidents": 1.0,
+      "fatal_accidents": 0.3182,
+      "persons_killed": 0.352,
+      "fatality_share_pct": -0.8534,
+      "total_cases_booked": -0.352,
+      "automation_case_share_pct": -0.474,
+      "mv_act_case_share_pct": 0.4745,
+      "towing_cases": 0.2942,
+      "total_fine_crores_inr": -0.3642,
+      "avg_fine_per_case_inr": -0.1834
+    },
+    "fatal_accidents": {
+      "total_accidents": 0.3182,
+      "fatal_accidents": 1.0,
+      "persons_killed": 0.9975,
+      "fatality_share_pct": 0.1632,
+      "total_cases_booked": -0.1468,
+      "automation_case_share_pct": 0.4468,
+      "mv_act_case_share_pct": -0.4459,
+      "towing_cases": -0.6036,
+      "total_fine_crores_inr": 0.3568,
+      "avg_fine_per_case_inr": 0.4429
+    },
+    "persons_killed": {
+      "total_accidents": 0.352,
+      "fatal_accidents": 0.9975,
+      "persons_killed": 1.0,
+      "fatality_share_pct": 0.1323,
+      "total_cases_booked": -0.156,
+      "automation_case_share_pct": 0.4349,
+      "mv_act_case_share_pct": -0.4345,
+      "towing_cases": -0.5837,
+      "total_fine_crores_inr": 0.3623,
+      "avg_fine_per_case_inr": 0.4582
+    },
+    "fatality_share_pct": {
+      "total_accidents": -0.8534,
+      "fatal_accidents": 0.1632,
+      "persons_killed": 0.1323,
+      "fatality_share_pct": 1.0,
+      "total_cases_booked": 0.3698,
+      "automation_case_share_pct": 0.8131,
+      "mv_act_case_share_pct": -0.8134,
+      "towing_cases": -0.6989,
+      "total_fine_crores_inr": 0.5822,
+      "avg_fine_per_case_inr": 0.4064
+    },
+    "total_cases_booked": {
+      "total_accidents": -0.352,
+      "fatal_accidents": -0.1468,
+      "persons_killed": -0.156,
+      "fatality_share_pct": 0.3698,
+      "total_cases_booked": 1.0,
+      "automation_case_share_pct": 0.5932,
+      "mv_act_case_share_pct": -0.5933,
+      "towing_cases": -0.0154,
+      "total_fine_crores_inr": 0.4131,
+      "avg_fine_per_case_inr": -0.0255
+    },
+    "automation_case_share_pct": {
+      "total_accidents": -0.474,
+      "fatal_accidents": 0.4468,
+      "persons_killed": 0.4349,
+      "fatality_share_pct": 0.8131,
+      "total_cases_booked": 0.5932,
+      "automation_case_share_pct": 1.0,
+      "mv_act_case_share_pct": -0.9999,
+      "towing_cases": -0.7399,
+      "total_fine_crores_inr": 0.7286,
+      "avg_fine_per_case_inr": 0.4883
+    },
+    "mv_act_case_share_pct": {
+      "total_accidents": 0.4745,
+      "fatal_accidents": -0.4459,
+      "persons_killed": -0.4345,
+      "fatality_share_pct": -0.8134,
+      "total_cases_booked": -0.5933,
+      "automation_case_share_pct": -0.9999,
+      "mv_act_case_share_pct": 1.0,
+      "towing_cases": 0.7351,
+      "total_fine_crores_inr": -0.7321,
+      "avg_fine_per_case_inr": -0.4922
+    },
+    "towing_cases": {
+      "total_accidents": 0.2942,
+      "fatal_accidents": -0.6036,
+      "persons_killed": -0.5837,
+      "fatality_share_pct": -0.6989,
+      "total_cases_booked": -0.0154,
+      "automation_case_share_pct": -0.7399,
+      "mv_act_case_share_pct": 0.7351,
+      "towing_cases": 1.0,
+      "total_fine_crores_inr": -0.4223,
+      "avg_fine_per_case_inr": -0.4097
+    },
+    "total_fine_crores_inr": {
+      "total_accidents": -0.3642,
+      "fatal_accidents": 0.3568,
+      "persons_killed": 0.3623,
+      "fatality_share_pct": 0.5822,
+      "total_cases_booked": 0.4131,
+      "automation_case_share_pct": 0.7286,
+      "mv_act_case_share_pct": -0.7321,
+      "towing_cases": -0.4223,
+      "total_fine_crores_inr": 1.0,
+      "avg_fine_per_case_inr": 0.8927
+    },
+    "avg_fine_per_case_inr": {
+      "total_accidents": -0.1834,
+      "fatal_accidents": 0.4429,
+      "persons_killed": 0.4582,
+      "fatality_share_pct": 0.4064,
+      "total_cases_booked": -0.0255,
+      "automation_case_share_pct": 0.4883,
+      "mv_act_case_share_pct": -0.4922,
+      "towing_cases": -0.4097,
+      "total_fine_crores_inr": 0.8927,
+      "avg_fine_per_case_inr": 1.0
+    }
+  },
+  "combined_correlations_spearman": {
+    "total_accidents": {
+      "total_accidents": 1.0,
+      "fatal_accidents": 0.2286,
+      "persons_killed": 0.25,
+      "fatality_share_pct": -0.8714,
+      "total_cases_booked": -0.4643,
+      "automation_case_share_pct": -0.5286,
+      "mv_act_case_share_pct": 0.5286,
+      "towing_cases": 0.4229,
+      "total_fine_crores_inr": -0.6,
+      "avg_fine_per_case_inr": -0.3286
+    },
+    "fatal_accidents": {
+      "total_accidents": 0.2286,
+      "fatal_accidents": 1.0,
+      "persons_killed": 0.9786,
+      "fatality_share_pct": 0.15,
+      "total_cases_booked": -0.1286,
+      "automation_case_share_pct": 0.5714,
+      "mv_act_case_share_pct": -0.5714,
+      "towing_cases": -0.6416,
+      "total_fine_crores_inr": 0.1714,
+      "avg_fine_per_case_inr": 0.1893
+    },
+    "persons_killed": {
+      "total_accidents": 0.25,
+      "fatal_accidents": 0.9786,
+      "persons_killed": 1.0,
+      "fatality_share_pct": 0.1393,
+      "total_cases_booked": -0.1321,
+      "automation_case_share_pct": 0.5571,
+      "mv_act_case_share_pct": -0.5571,
+      "towing_cases": -0.6057,
+      "total_fine_crores_inr": 0.1571,
+      "avg_fine_per_case_inr": 0.2107
+    },
+    "fatality_share_pct": {
+      "total_accidents": -0.8714,
+      "fatal_accidents": 0.15,
+      "persons_killed": 0.1393,
+      "fatality_share_pct": 1.0,
+      "total_cases_booked": 0.3714,
+      "automation_case_share_pct": 0.7821,
+      "mv_act_case_share_pct": -0.7821,
+      "towing_cases": -0.7527,
+      "total_fine_crores_inr": 0.6714,
+      "avg_fine_per_case_inr": 0.5393
+    },
+    "total_cases_booked": {
+      "total_accidents": -0.4643,
+      "fatal_accidents": -0.1286,
+      "persons_killed": -0.1321,
+      "fatality_share_pct": 0.3714,
+      "total_cases_booked": 1.0,
+      "automation_case_share_pct": 0.4679,
+      "mv_act_case_share_pct": -0.4679,
+      "towing_cases": -0.1649,
+      "total_fine_crores_inr": 0.6393,
+      "avg_fine_per_case_inr": 0.1429
+    },
+    "automation_case_share_pct": {
+      "total_accidents": -0.5286,
+      "fatal_accidents": 0.5714,
+      "persons_killed": 0.5571,
+      "fatality_share_pct": 0.7821,
+      "total_cases_booked": 0.4679,
+      "automation_case_share_pct": 1.0,
+      "mv_act_case_share_pct": -1.0,
+      "towing_cases": -0.8781,
+      "total_fine_crores_inr": 0.7214,
+      "avg_fine_per_case_inr": 0.3857
+    },
+    "mv_act_case_share_pct": {
+      "total_accidents": 0.5286,
+      "fatal_accidents": -0.5714,
+      "persons_killed": -0.5571,
+      "fatality_share_pct": -0.7821,
+      "total_cases_booked": -0.4679,
+      "automation_case_share_pct": -1.0,
+      "mv_act_case_share_pct": 1.0,
+      "towing_cases": 0.8781,
+      "total_fine_crores_inr": -0.7214,
+      "avg_fine_per_case_inr": -0.3857
+    },
+    "towing_cases": {
+      "total_accidents": 0.4229,
+      "fatal_accidents": -0.6416,
+      "persons_killed": -0.6057,
+      "fatality_share_pct": -0.7527,
+      "total_cases_booked": -0.1649,
+      "automation_case_share_pct": -0.8781,
+      "mv_act_case_share_pct": 0.8781,
+      "towing_cases": 1.0,
+      "total_fine_crores_inr": -0.6093,
+      "avg_fine_per_case_inr": -0.5376
+    },
+    "total_fine_crores_inr": {
+      "total_accidents": -0.6,
+      "fatal_accidents": 0.1714,
+      "persons_killed": 0.1571,
+      "fatality_share_pct": 0.6714,
+      "total_cases_booked": 0.6393,
+      "automation_case_share_pct": 0.7214,
+      "mv_act_case_share_pct": -0.7214,
+      "towing_cases": -0.6093,
+      "total_fine_crores_inr": 1.0,
+      "avg_fine_per_case_inr": 0.6643
+    },
+    "avg_fine_per_case_inr": {
+      "total_accidents": -0.3286,
+      "fatal_accidents": 0.1893,
+      "persons_killed": 0.2107,
+      "fatality_share_pct": 0.5393,
+      "total_cases_booked": 0.1429,
+      "automation_case_share_pct": 0.3857,
+      "mv_act_case_share_pct": -0.3857,
+      "towing_cases": -0.5376,
+      "total_fine_crores_inr": 0.6643,
+      "avg_fine_per_case_inr": 1.0
+    }
+  },
+  "key_findings": [
+    "Total recorded crashes fell from 8,426 (2007) to 4,893 (2025), a -41.9% reduction, largely driven by fewer non-fatal crashes.",
+    "Fatal crashes dropped less sharply (957 in 2007 vs 843 in 2025, -11.9%), pushing fatality share from 11.4% (2007) to 17.2% (2025) (Spearman rho = 0.81, p = 2.972e-05).",
+    "2020–2021 marked the lowest crash totals on record (3,236 and 3,213), reflecting COVID-19 mobility restrictions; post-COVID crashes rebounded to 4,974 (2023) and 4,893 (2025), with fatal crashes surging back to 882 in 2023.",
+    "Automated (camera/ITMS) enforcement transformed Bengaluru traffic policing: its share of total cases rose from 4.7% (2011) to 97.2% (2023) and 87.8% (2025).",
+    "Average collected fine per booked case jumped 2.5x from INR 145 (2011) to INR 369 (2025), peaking at INR 258.17 Cr in 2025.",
+    "Top 5 offences account for 81.2% of all 6.86 Cr recorded offence cases (2018–2025), led by Rider without Helmet, Pillion without Helmet, Wrong Parking, Jumping Traffic Signal, and Without Safety Belt.",
+    "Towing cases dropped sharply after 2017 (2.70 lakh) and were reported as 0 in 2023–2025, while 13 offence categories had blank entries in 2023 and 13 in 2025.",
+    "Monthly Drink & Drive enforcement (2016–2017) peaked in December (avg 8,592 cases; Dec 2017 hit 10,517) and dipped in May (avg 3,248 cases)."
+  ]
+}

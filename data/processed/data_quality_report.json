@@ -1,0 +1,309 @@
+{
+  "raw_inventory": {
+    "road_crashes": {
+      "logical_name": "Annual Road Crashes Summary (2007–2025)",
+      "raw_filename": "cases and fines collected.csv",
+      "note": "Filename is swapped with the offences table; preserved verbatim inside data/raw/.",
+      "rows": 19,
+      "columns": 5,
+      "column_names": [
+        "Year",
+        "Fatal Road Accidents",
+        "Killed",
+        "Non-Fatal Road Accidents",
+        "Total"
+      ],
+      "missing_cells_total": 0,
+      "missing_by_column": {},
+      "exact_duplicate_rows": 0,
+      "has_coordinates": false,
+      "has_location_names": true,
+      "has_sub_daily_time": false
+    },
+    "cases_and_fines": {
+      "logical_name": "Annual Traffic Enforcement Cases & Fines by Act (2011–2025)",
+      "raw_filename": "cases booked under MV act.csv",
+      "note": "Aggregated city-level enforcement table under M.V., K.P., Towing, K.T.C. Acts, and Automation.",
+      "rows": 15,
+      "columns": 13,
+      "column_names": [
+        "YEAR",
+        "M.V.Act Cases",
+        "M.V.Act Fine",
+        "K.P.Act Cases",
+        "K.P.Act Fine",
+        "Towing Cases",
+        "Towing Charges",
+        "K.T.C Act Cases",
+        "K.T.C Act Fine",
+        "Automation cases",
+        "Automation Fine",
+        "Total Cases Booked",
+        "Total Fine Collected"
+      ],
+      "missing_cells_total": 8,
+      "missing_by_column": {
+        "K.T.C Act Cases": 4,
+        "K.T.C Act Fine": 4
+      },
+      "exact_duplicate_rows": 0,
+      "has_coordinates": false,
+      "has_location_names": false,
+      "has_sub_daily_time": false
+    },
+    "traffic_offences": {
+      "logical_name": "Annual Traffic Offences Breakdown by Category (2018–2025)",
+      "raw_filename": "road crashes.csv",
+      "note": "Filename is swapped with the road crashes table; preserved verbatim inside data/raw/.",
+      "rows": 41,
+      "columns": 10,
+      "column_names": [
+        "Unnamed: 0",
+        "Type of Offences",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "missing_cells_total": 30,
+      "missing_by_column": {
+        "Unnamed: 0": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2023": 13,
+        "2025": 13
+      },
+      "exact_duplicate_rows": 0,
+      "has_coordinates": false,
+      "has_location_names": false,
+      "has_sub_daily_time": false
+    },
+    "drink_and_drive": {
+      "logical_name": "Monthly Drink & Drive Enforcement Cases (2016–2018)",
+      "raw_filename": "drunk and drive.csv",
+      "note": "2018 contains January–February only; March–December are recorded as NA.",
+      "rows": 13,
+      "columns": 4,
+      "column_names": [
+        "Month",
+        "2016 - No. of Drink and Drive Cases booked",
+        "2017 - No. of Drink and Drive Cases booked",
+        "2018 - No. of Drink and Drive Cases booked"
+      ],
+      "missing_cells_total": 11,
+      "missing_by_column": {
+        "2018 - No. of Drink and Drive Cases booked": 11
+      },
+      "exact_duplicate_rows": 0,
+      "has_coordinates": false,
+      "has_location_names": false,
+      "has_sub_daily_time": false
+    }
+  },
+  "cleaning_reports": {
+    "road_crashes": {
+      "rows_raw": 19,
+      "rows_clean": 19,
+      "exact_duplicates_removed": 0,
+      "year_range": [
+        2007,
+        2025
+      ],
+      "missing_years": [],
+      "missing_values": 0,
+      "comma_formatted_strings_parsed": [
+        "non_fatal_accidents",
+        "total_accidents"
+      ],
+      "arithmetic_mismatches": 0,
+      "negative_values_found": 0,
+      "killed_less_than_fatal_rows": 0,
+      "outlier_years_total": [],
+      "outlier_years_fatal": [],
+      "transformations": [
+        "Standardized column headers to snake_case.",
+        "Stripped thousands commas from quoted numeric fields ('7,469', '8,426').",
+        "Parsed numeric columns to nullable Int64; sorted chronologically.",
+        "Verified fatal_accidents + non_fatal_accidents == total_accidents for every year.",
+        "Added derived severity-ratio, YoY change, COVID period flag, and IQR outlier flags (no rows deleted)."
+      ]
+    },
+    "cases_and_fines": {
+      "rows_raw": 15,
+      "rows_clean": 15,
+      "exact_duplicates_removed": 0,
+      "year_range": [
+        2011,
+        2025
+      ],
+      "ktc_missing_years": [
+        2011,
+        2012,
+        2019,
+        2020
+      ],
+      "towing_zero_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "case_sum_discrepancies": [
+        {
+          "year": 2022,
+          "diff": -22.0
+        }
+      ],
+      "fine_sum_discrepancies": [],
+      "outlier_years_avg_fine": [
+        2025
+      ],
+      "missing_policy": "Preserved blank K.T.C. Act cells as NaN (not silently converted to 0) and added explicit 'ktc_reported' boolean flag.",
+      "transformations": [
+        "Standardized all column headers to snake_case with explicit '_inr' currency suffixes.",
+        "Converted all case counts and fine amounts to numeric while preserving NaNs.",
+        "Reconciled sum of component acts against reported totals (flagged minor 2022 case discrepancy of -22 cases).",
+        "Derived automation share, manual MV share, towing share, avg fine per case, fine in INR Crores, and YoY growth."
+      ]
+    },
+    "traffic_offences": {
+      "rows_raw_including_total": 41,
+      "offence_categories_count": 40,
+      "exact_duplicates_removed": 0,
+      "year_range": [
+        2018,
+        2025
+      ],
+      "long_rows": 320,
+      "missing_cells_by_year": {
+        "2018": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 0,
+        "2022": 0,
+        "2023": 13,
+        "2024": 0,
+        "2025": 13
+      },
+      "total_missing_cells": 29,
+      "sum_vs_reported_total_discrepancies": [],
+      "sum_reconciliation": [
+        {
+          "year": 2018,
+          "computed_sum": 8274663.0,
+          "reported_total": 8274663.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2019,
+          "computed_sum": 7925134.0,
+          "reported_total": 7925134.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2020,
+          "computed_sum": 8383737.0,
+          "reported_total": 8383737.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2021,
+          "computed_sum": 9305857.0,
+          "reported_total": 9305857.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2022,
+          "computed_sum": 10449571.0,
+          "reported_total": 10449571.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2023,
+          "computed_sum": 8999379.0,
+          "reported_total": 8999379.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2024,
+          "computed_sum": 8288848.0,
+          "reported_total": 8288848.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2025,
+          "computed_sum": 6988400.0,
+          "reported_total": 6988400.0,
+          "diff": 0.0
+        }
+      ],
+      "missing_policy": "Preserved blank offence-year cells as NaN (do NOT assume zero: 2023 and 2025 have systematic non-reporting of several manual offences, and 'Carrying excess passenger in goods vehicles' started in 2021).",
+      "transformations": [
+        "Separated summary 'Total' row from the 40 individual offence rows for reconciliation.",
+        "Assigned each offence to one of 7 thematic safety categories.",
+        "Created both wide (analysis matrix) and tidy long (320 offence-year rows) tables.",
+        "Computed annual share %, within-year rank, YoY % change (no forward-fill), and missingness flags."
+      ]
+    },
+    "drink_and_drive": {
+      "rows_raw_including_total": 13,
+      "tidy_monthly_rows": 36,
+      "observed_monthly_records": 26,
+      "missing_monthly_records": 10,
+      "missing_note": "2018 March–December are recorded as NA in the source file; excluded from full-year totals.",
+      "exact_duplicates_removed": 0,
+      "reconciliation_vs_reported_total": [
+        {
+          "year": 2016,
+          "computed_sum": 58928.0,
+          "reported_total": 59028.0,
+          "diff": 100.0
+        },
+        {
+          "year": 2017,
+          "computed_sum": 73741.0,
+          "reported_total": 73741.0,
+          "diff": 0.0
+        },
+        {
+          "year": 2018,
+          "computed_sum": 12277.0,
+          "reported_total": null,
+          "diff": null
+        }
+      ],
+      "outlier_months": [
+        {
+          "year": 2016,
+          "month": "May",
+          "cases": 1829.0
+        },
+        {
+          "year": 2016,
+          "month": "June",
+          "cases": 2482.0
+        },
+        {
+          "year": 2017,
+          "month": "December",
+          "cases": 10517.0
+        }
+      ],
+      "transformations": [
+        "Separated reported 'Total' row and reconciled column sums against it (found 2016 diff of +100: reported 59,028 vs monthly sum 58,928).",
+        "Reshaped wide monthly columns into tidy time-indexed format (36 rows: 26 observed, 10 NA).",
+        "Added month number, ISO date (YYYY-MM-01), Bengaluru season label, and IQR outlier flags."
+      ]
+    }
+  },
+  "global_limitations": [
+    "All four supplied files are city-level aggregated summaries, not individual crash or citation records.",
+    "No geographic coordinates (latitude/longitude), police stations, wards, or road names exist in the raw files.",
+    "No sub-daily timestamps, day-of-week, vehicle type, weather, or repeat-offender IDs exist.",
+    "No traffic exposure denominator (registered vehicles, VKT, or population) is provided, so counts represent recorded incidents/cases rather than exposure-adjusted risk."
+  ]
+}

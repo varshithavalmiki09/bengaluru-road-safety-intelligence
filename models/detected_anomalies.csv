@@ -1,0 +1,22 @@
+dataset,entity,year,metric,score,method
+Annual Integrated (2011–2025),Year 2016,2016,Crashes YoY=55.5% | Fines=67.0 Cr | AvgFine=INR 73,0.579,Isolation Forest
+Annual Integrated (2011–2025),Year 2017,2017,Crashes YoY=-32.5% | Fines=112.4 Cr | AvgFine=INR 110,0.5154,Isolation Forest
+Annual Integrated (2011–2025),Year 2025,2025,Crashes YoY=2.6% | Fines=258.2 Cr | AvgFine=INR 369,0.6199,Isolation Forest
+Traffic Offences YoY (2018–2025),HTV prohibited (2025),2025,"Cases=23,682 | YoY=+2827.3% | z=48.16",0.7892,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Others (2025),2025,"Cases=301,142 | YoY=+1810.2% | z=30.93",0.7325,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Without Safety belt (2023),2023,"Cases=804,489 | YoY=+554.4% | z=9.65",0.6829,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Over speeding (2024),2024,"Cases=40,890 | YoY=+1698.2% | z=29.03",0.6816,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Rider- without Helmet (2023),2023,"Cases=4,015,729 | YoY=-8.6% | z=0.12",0.6677,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Rider- without Helmet (2020),2020,"Cases=3,184,367 | YoY=+56.4% | z=1.22",0.6493,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Rider- without Helmet (2022),2022,"Cases=4,392,381 | YoY=+12.6% | z=0.48",0.6207,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Rider- without Helmet (2021),2021,"Cases=3,900,651 | YoY=+22.5% | z=0.64",0.619,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),HTV prohibited (2022),2022,"Cases=9,413 | YoY=+1132.1% | z=19.44",0.6186,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Rider- without Helmet (2024),2024,"Cases=3,191,814 | YoY=-20.5% | z=-0.08",0.6179,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Over taking by left (2019),2019,"Cases=43,469 | YoY=+946.4% | z=16.30",0.615,Isolation Forest + MAD Z
+Traffic Offences YoY (2018–2025),Jumping traffic signal (2023),2023,"Cases=1,088,276 | YoY=+158.8% | z=2.95",0.6033,Isolation Forest + MAD Z
+Drink & Drive Monthly (2016–2018),April 2016,2016,"Cases=3,434 | Robust Z=-2.09",2.09,Robust MAD Z-Score (|z|>=2)
+Drink & Drive Monthly (2016–2018),May 2016,2016,"Cases=1,829 | Robust Z=-3.68",3.68,Robust MAD Z-Score (|z|>=2)
+Drink & Drive Monthly (2016–2018),June 2016,2016,"Cases=2,482 | Robust Z=-3.03",3.03,Robust MAD Z-Score (|z|>=2)
+Drink & Drive Monthly (2016–2018),January 2017,2017,"Cases=3,405 | Robust Z=-2.12",2.12,Robust MAD Z-Score (|z|>=2)
+Drink & Drive Monthly (2016–2018),November 2017,2017,"Cases=7,798 | Robust Z=+2.22",2.22,Robust MAD Z-Score (|z|>=2)
+Drink & Drive Monthly (2016–2018),December 2017,2017,"Cases=10,517 | Robust Z=+4.90",4.9,Robust MAD Z-Score (|z|>=2)

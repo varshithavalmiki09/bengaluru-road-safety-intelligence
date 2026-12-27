@@ -1,0 +1,321 @@
+sr_no,offence_type,offence_category,year,cases,is_missing,year_share_pct,year_rank,yoy_change_pct,is_covid_year
+12,Black film,Documentation & Equipment,2018,26858.0,False,0.3245811944244738,20.0,,False
+12,Black film,Documentation & Equipment,2019,23183.0,False,0.2925250222898439,24.0,-13.683073944448576,False
+12,Black film,Documentation & Equipment,2020,28197.0,False,0.33632972980903386,15.0,21.62791700815252,True
+12,Black film,Documentation & Equipment,2021,9218.0,False,0.0990558956579711,18.0,-67.30857892683619,True
+12,Black film,Documentation & Equipment,2022,6964.0,False,0.06664388423218523,25.0,-24.452158819700585,False
+12,Black film,Documentation & Equipment,2023,,True,,,,False
+12,Black film,Documentation & Equipment,2024,2263.0,False,0.027301743257929206,27.0,,False
+12,Black film,Documentation & Equipment,2025,,True,,,,False
+31,Carrying Excess school children,Loading & Passenger Violations,2018,5043.0,False,0.060945080180304624,33.0,,False
+31,Carrying Excess school children,Loading & Passenger Violations,2019,2388.0,False,0.030131982626413634,33.0,-52.64723378941106,False
+31,Carrying Excess school children,Loading & Passenger Violations,2020,917.0,False,0.010937843112206407,32.0,-61.59966499162479,True
+31,Carrying Excess school children,Loading & Passenger Violations,2021,1750.0,False,0.018805360967829185,28.0,90.83969465648856,True
+31,Carrying Excess school children,Loading & Passenger Violations,2022,1906.0,False,0.018239983249073093,29.0,8.914285714285718,False
+31,Carrying Excess school children,Loading & Passenger Violations,2023,,True,,,,False
+31,Carrying Excess school children,Loading & Passenger Violations,2024,918.0,False,0.011075121657436595,30.0,,False
+31,Carrying Excess school children,Loading & Passenger Violations,2025,,True,,,,False
+3,Carrying excess passenger,Loading & Passenger Violations,2018,21574.0,False,0.26072360892522145,24.0,,False
+3,Carrying excess passenger,Loading & Passenger Violations,2019,28322.0,False,0.3573693517358823,21.0,31.278390655418555,False
+3,Carrying excess passenger,Loading & Passenger Violations,2020,23107.0,False,0.27561694743048354,16.0,-18.413247652001974,True
+3,Carrying excess passenger,Loading & Passenger Violations,2021,27128.0,False,0.2915153327630115,14.0,17.401653178690445,True
+3,Carrying excess passenger,Loading & Passenger Violations,2022,16218.0,False,0.15520254372165135,19.0,-40.21675022117369,False
+3,Carrying excess passenger,Loading & Passenger Violations,2023,1835.0,False,0.020390295819300422,21.0,-88.6854112714268,False
+3,Carrying excess passenger,Loading & Passenger Violations,2024,3801.0,False,0.04585679457507244,22.0,107.13896457765668,False
+3,Carrying excess passenger,Loading & Passenger Violations,2025,19010.0,False,0.27202220823078244,17.0,400.13154433043934,False
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2018,,True,,,,False
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2019,,True,,,,False
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2020,,True,,,,True
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2021,20794.0,False,0.2234506719800229,16.0,,True
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2022,57946.0,False,0.5545299419468991,11.0,178.6669231509089,False
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2023,1819.0,False,0.02021250577400952,22.0,-96.86087046560591,False
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2024,2619.0,False,0.03159667061092205,25.0,43.9802089059923,False
+38,Carrying excess passenger in goods vehicles,Loading & Passenger Violations,2025,6076.0,False,0.0869440787590865,23.0,131.99694539900725,False
+29,Carrying lengthy material,Loading & Passenger Violations,2018,353416.0,False,4.271062156851584,9.0,,False
+29,Carrying lengthy material,Loading & Passenger Violations,2019,234262.0,False,2.955937401184636,8.0,-33.71494216447473,False
+29,Carrying lengthy material,Loading & Passenger Violations,2020,42744.0,False,0.509844237718812,14.0,-81.75376288087696,True
+29,Carrying lengthy material,Loading & Passenger Violations,2021,29147.0,False,0.3132113463596099,13.0,-31.81031255848774,True
+29,Carrying lengthy material,Loading & Passenger Violations,2022,20231.0,False,0.1936060341615938,17.0,-30.58976910145127,False
+29,Carrying lengthy material,Loading & Passenger Violations,2023,1465.0,False,0.016278901021948292,25.0,-92.75863773417034,False
+29,Carrying lengthy material,Loading & Passenger Violations,2024,2504.0,False,0.03020926430307324,26.0,70.92150170648463,False
+29,Carrying lengthy material,Loading & Passenger Violations,2025,7328.0,False,0.10485948142636368,22.0,192.65175718849838,False
+24,Dazzling head light,Documentation & Equipment,2018,7588.0,False,0.09170161975176512,32.0,,False
+24,Dazzling head light,Documentation & Equipment,2019,1280.0,False,0.01615114646641937,36.0,-83.13125988402741,False
+24,Dazzling head light,Documentation & Equipment,2020,1354.0,False,0.016150315783999426,30.0,5.781250000000004,True
+24,Dazzling head light,Documentation & Equipment,2021,727.0,False,0.007812284242063897,32.0,-46.30723781388478,True
+24,Dazzling head light,Documentation & Equipment,2022,473.0,False,0.004526501614276797,34.0,-34.93810178817056,False
+24,Dazzling head light,Documentation & Equipment,2023,,True,,,,False
+24,Dazzling head light,Documentation & Equipment,2024,8348.0,False,0.10071363354714673,18.0,,False
+24,Dazzling head light,Documentation & Equipment,2025,,True,,,,False
+18,Def. reg. no. plate,Documentation & Equipment,2018,487741.0,False,5.894391106924838,5.0,,False
+18,Def. reg. no. plate,Documentation & Equipment,2019,288568.0,False,3.6411750261888316,6.0,-40.83581244964029,False
+18,Def. reg. no. plate,Documentation & Equipment,2020,253425.0,False,3.022816674712005,7.0,-12.178412020736884,True
+18,Def. reg. no. plate,Documentation & Equipment,2021,456521.0,False,4.90573839679677,5.0,80.14047548584394,True
+18,Def. reg. no. plate,Documentation & Equipment,2022,388488.0,False,3.7177411398037297,6.0,-14.902490794508905,False
+18,Def. reg. no. plate,Documentation & Equipment,2023,114103.0,False,1.267898596114243,8.0,-70.62895121599637,False
+18,Def. reg. no. plate,Documentation & Equipment,2024,184502.0,False,2.2259064227019243,7.0,61.69776430067571,False
+18,Def. reg. no. plate,Documentation & Equipment,2025,150861.0,False,2.15873447427165,8.0,-18.23340668393838,False
+9,Defective silencer,Documentation & Equipment,2018,9519.0,False,0.11503791755627993,29.0,,False
+9,Defective silencer,Documentation & Equipment,2019,5338.0,False,0.06735532799823953,30.0,-43.92268095388171,False
+9,Defective silencer,Documentation & Equipment,2020,2586.0,False,0.03084543324772712,28.0,-51.55488947171225,True
+9,Defective silencer,Documentation & Equipment,2021,2501.0,False,0.026875547303166165,26.0,-3.2869296210363497,True
+9,Defective silencer,Documentation & Equipment,2022,1423.0,False,0.013617783926249221,30.0,-43.10275889644143,False
+9,Defective silencer,Documentation & Equipment,2023,296.0,False,0.003289115837881703,26.0,-79.1988756148981,False
+9,Defective silencer,Documentation & Equipment,2024,1630.0,False,0.019664976363422276,28.0,450.6756756756757,False
+9,Defective silencer,Documentation & Equipment,2025,5080.0,False,0.07269188941674774,24.0,211.65644171779144,False
+6,Demanding.excess fare,Commercial & Fare Violations,2018,18235.0,False,0.22037151241083774,27.0,,False
+6,Demanding.excess fare,Commercial & Fare Violations,2019,23002.0,False,0.2902411492348268,25.0,26.14203454894435,False
+6,Demanding.excess fare,Commercial & Fare Violations,2020,11808.0,False,0.1408441128341693,20.0,-48.66533344926528,True
+6,Demanding.excess fare,Commercial & Fare Violations,2021,644.0,False,0.0069203728361611405,33.0,-94.54607046070461,True
+6,Demanding.excess fare,Commercial & Fare Violations,2022,2179.0,False,0.02085253069240833,27.0,238.35403726708074,False
+6,Demanding.excess fare,Commercial & Fare Violations,2023,1599.0,False,0.017767892651259606,23.0,-26.61771454795778,False
+6,Demanding.excess fare,Commercial & Fare Violations,2024,3168.0,False,0.0382200276805655,24.0,98.12382739212006,False
+6,Demanding.excess fare,Commercial & Fare Violations,2025,4023.0,False,0.05756682502432602,26.0,26.988636363636353,False
+4,Drunken driving,Dangerous & Impaired Driving,2018,53092.0,False,0.6416212962388921,17.0,,False
+4,Drunken driving,Dangerous & Impaired Driving,2019,40602.0,False,0.5123194131480932,19.0,-23.52520153695472,False
+4,Drunken driving,Dangerous & Impaired Driving,2020,5343.0,False,0.0637305297148515,27.0,-86.84054972661446,True
+4,Drunken driving,Dangerous & Impaired Driving,2021,4144.0,False,0.04453109477181951,24.0,-22.440576455174998,True
+4,Drunken driving,Dangerous & Impaired Driving,2022,26371.0,False,0.2523644272094998,13.0,536.3658301158301,False
+4,Drunken driving,Dangerous & Impaired Driving,2023,7053.0,False,0.07837207433979612,14.0,-73.25471161503167,False
+4,Drunken driving,Dangerous & Impaired Driving,2024,23608.0,False,0.28481641839734545,12.0,234.72281298738125,False
+4,Drunken driving,Dangerous & Impaired Driving,2025,38919.0,False,0.5569085913800012,13.0,64.8551338529312,False
+22,Footpath parking,Parking Violations,2018,33468.0,False,0.4044636017200942,19.0,,False
+22,Footpath parking,Parking Violations,2019,42567.0,False,0.5371139465906822,18.0,27.18716385801363,False
+22,Footpath parking,Parking Violations,2020,45455.0,False,0.5421806528520635,13.0,6.784598397819908,True
+22,Footpath parking,Parking Violations,2021,74851.0,False,0.80434289931599,10.0,64.67055329446706,True
+22,Footpath parking,Parking Violations,2022,153983.0,False,1.4735820255204737,9.0,105.7193624667673,False
+22,Footpath parking,Parking Violations,2023,78238.0,False,0.8693710977168536,9.0,-49.190495054648885,False
+22,Footpath parking,Parking Violations,2024,117416.0,False,1.416553904716313,9.0,50.075410925637165,False
+22,Footpath parking,Parking Violations,2025,128821.0,False,1.8433547020777288,9.0,9.713326974177283,False
+10,Free Wheeling,Dangerous & Impaired Driving,2018,79.0,False,0.0009547216605679289,39.0,,False
+10,Free Wheeling,Dangerous & Impaired Driving,2019,38.0,False,0.000479487160721825,39.0,-51.89873417721519,False
+10,Free Wheeling,Dangerous & Impaired Driving,2020,11.0,False,0.0001312064059261401,39.0,-71.05263157894737,True
+10,Free Wheeling,Dangerous & Impaired Driving,2021,25.0,False,0.00026864801382613123,39.0,127.2727272727273,True
+10,Free Wheeling,Dangerous & Impaired Driving,2022,85.0,False,0.0008134305226501643,37.0,240.0,False
+10,Free Wheeling,Dangerous & Impaired Driving,2023,,True,,,,False
+10,Free Wheeling,Dangerous & Impaired Driving,2024,11.0,False,0.000132708429446408,38.0,,False
+10,Free Wheeling,Dangerous & Impaired Driving,2025,,True,,,,False
+20,HTV prohibited,Signal & Entry Control,2018,7900.0,False,0.09547216605679289,31.0,,False
+20,HTV prohibited,Signal & Entry Control,2019,4377.0,False,0.05522935006524811,32.0,-44.59493670886076,False
+20,HTV prohibited,Signal & Entry Control,2020,1165.0,False,0.013895951173086655,31.0,-73.38359607036783,True
+20,HTV prohibited,Signal & Entry Control,2021,764.0,False,0.00820988330252657,31.0,-34.4206008583691,True
+20,HTV prohibited,Signal & Entry Control,2022,9413.0,False,0.09008025305536466,22.0,1132.068062827225,False
+20,HTV prohibited,Signal & Entry Control,2023,1966.0,False,0.021845951815119686,20.0,-79.11399128864336,False
+20,HTV prohibited,Signal & Entry Control,2024,809.0,False,0.00976010176564946,31.0,-58.850457782299095,False
+20,HTV prohibited,Signal & Entry Control,2025,23682.0,False,0.33887585141090953,14.0,2827.317676143387,False
+14,Jumping traffic signal,Signal & Entry Control,2018,636825.0,False,7.696083816343941,4.0,,False
+14,Jumping traffic signal,Signal & Entry Control,2019,1062078.0,False,13.401388544345117,4.0,66.77705806147686,False
+14,Jumping traffic signal,Signal & Entry Control,2020,890466.0,False,10.621349405402388,3.0,-16.158135278199904,True
+14,Jumping traffic signal,Signal & Entry Control,2021,822529.0,False,8.838831286575756,3.0,-7.629376079490968,True
+14,Jumping traffic signal,Signal & Entry Control,2022,420541.0,False,4.0244810050096795,5.0,-48.872197819165045,False
+14,Jumping traffic signal,Signal & Entry Control,2023,1088276.0,False,12.092789958062662,4.0,158.7800000475578,False
+14,Jumping traffic signal,Signal & Entry Control,2024,680900.0,False,8.214651782732654,4.0,-37.43315114915702,False
+14,Jumping traffic signal,Signal & Entry Control,2025,662447.0,False,9.479237021349665,5.0,-2.7100895873109154,False
+15,Lane discipline,Signal & Entry Control,2018,387668.0,False,4.685000464671492,8.0,,False
+15,Lane discipline,Signal & Entry Control,2019,184766.0,False,2.331392756261282,10.0,-52.3391149127604,False
+15,Lane discipline,Signal & Entry Control,2020,61829.0,False,0.7374873520006651,10.0,-66.53659223017222,True
+15,Lane discipline,Signal & Entry Control,2021,21762.0,False,0.2338527230753707,15.0,-64.80292419414837,True
+15,Lane discipline,Signal & Entry Control,2022,15580.0,False,0.14909702991634777,20.0,-28.407315504089702,False
+15,Lane discipline,Signal & Entry Control,2023,,True,,,,False
+15,Lane discipline,Signal & Entry Control,2024,1522.0,False,0.018362020874312088,29.0,,False
+15,Lane discipline,Signal & Entry Control,2025,,True,,,,False
+19,No Entry,Signal & Entry Control,2018,443084.0,False,5.354707496849116,6.0,,False
+19,No Entry,Signal & Entry Control,2019,386389.0,False,4.875488540635401,5.0,-12.795542154535033,False
+19,No Entry,Signal & Entry Control,2020,353951.0,False,4.221876234905746,5.0,-8.395166529067854,True
+19,No Entry,Signal & Entry Control,2021,366595.0,False,3.9394007451436233,6.0,3.572245875841573,True
+19,No Entry,Signal & Entry Control,2022,499010.0,False,4.775411354207747,4.0,36.1202416836018,False
+19,No Entry,Signal & Entry Control,2023,144290.0,False,1.603332852189023,6.0,-71.08474780064527,False
+19,No Entry,Signal & Entry Control,2024,186951.0,False,2.2554521448577654,6.0,29.566151500450477,False
+19,No Entry,Signal & Entry Control,2025,302962.0,False,4.335212638085971,6.0,62.054228113248925,False
+39,Not produced documents,Documentation & Equipment,2018,21962.0,False,0.2654126216378842,23.0,,False
+39,Not produced documents,Documentation & Equipment,2019,23785.0,False,0.3001211083623318,23.0,8.30070121118296,False
+39,Not produced documents,Documentation & Equipment,2020,8114.0,False,0.09678261615315462,24.0,-65.88606264452386,True
+39,Not produced documents,Documentation & Equipment,2021,2457.0,False,0.026402726798832175,27.0,-69.71900419028839,True
+39,Not produced documents,Documentation & Equipment,2022,1924.0,False,0.018412239124457837,28.0,-21.693121693121697,False
+39,Not produced documents,Documentation & Equipment,2023,,True,,,,False
+39,Not produced documents,Documentation & Equipment,2024,534.0,False,0.00644239102948926,32.0,,False
+39,Not produced documents,Documentation & Equipment,2025,,True,,,,False
+40,Others,Other Offences,2018,204515.0,False,2.471581017861392,11.0,,False
+40,Others,Other Offences,2019,115339.0,False,1.455357095539331,12.0,-43.60364765420629,False
+40,Others,Other Offences,2020,53239.0,False,0.6350270768274339,12.0,-53.841285254770725,True
+40,Others,Other Offences,2021,33680.0,False,0.36192260422656397,12.0,-36.73810552414584,True
+40,Others,Other Offences,2022,26277.0,False,0.2514648687491573,14.0,-21.980403800475056,False
+40,Others,Other Offences,2023,17966.0,False,0.19963599710602253,11.0,-31.628420291509684,False
+40,Others,Other Offences,2024,15765.0,False,0.19019530820205655,14.0,-12.250918401424915,False
+40,Others,Other Offences,2025,301142.0,False,4.309169480853987,7.0,1810.1934665398035,False
+2,Over speeding,Dangerous & Impaired Driving,2018,90942.0,False,1.099041737409729,15.0,,False
+2,Over speeding,Dangerous & Impaired Driving,2019,61531.0,False,0.7764032759572267,15.0,-32.34039277781443,False
+2,Over speeding,Dangerous & Impaired Driving,2020,59071.0,False,0.7045903276784565,11.0,-3.997984755651618,True
+2,Over speeding,Dangerous & Impaired Driving,2021,55482.0,False,0.5962051641240566,11.0,-6.075739364493571,True
+2,Over speeding,Dangerous & Impaired Driving,2022,50095.0,False,0.47939767096658803,12.0,-9.709455318842142,False
+2,Over speeding,Dangerous & Impaired Driving,2023,2274.0,False,0.025268410186969566,19.0,-95.46062481285557,False
+2,Over speeding,Dangerous & Impaired Driving,2024,40890.0,False,0.49331342546032936,11.0,1698.1530343007914,False
+2,Over speeding,Dangerous & Impaired Driving,2025,40439.0,False,0.5786589204968233,12.0,-1.1029591587185084,False
+16,Over taking by left,Signal & Entry Control,2018,4154.0,False,0.05020144022783768,34.0,,False
+16,Over taking by left,Signal & Entry Control,2019,43469.0,False,0.5484954576162372,17.0,946.437168993741,False
+16,Over taking by left,Signal & Entry Control,2020,133.0,False,0.0015864047261978757,35.0,-99.69403482941867,True
+16,Over taking by left,Signal & Entry Control,2021,89.0,False,0.0009563869292210272,35.0,-33.08270676691729,True
+16,Over taking by left,Signal & Entry Control,2022,385.0,False,0.0036843617790625087,35.0,332.5842696629214,False
+16,Over taking by left,Signal & Entry Control,2023,,True,,,,False
+16,Over taking by left,Signal & Entry Control,2024,32.0,False,0.0003860608856622778,35.0,,False
+16,Over taking by left,Signal & Entry Control,2025,,True,,,,False
+36,Parked at BMTC bus stop,Parking Violations,2018,18562.0,False,0.2243233349805303,26.0,,False
+36,Parked at BMTC bus stop,Parking Violations,2019,8384.0,False,0.10579000935504687,29.0,-54.83245339941817,False
+36,Parked at BMTC bus stop,Parking Violations,2020,5910.0,False,0.07049362354758983,26.0,-29.508587786259543,True
+36,Parked at BMTC bus stop,Parking Violations,2021,3569.0,False,0.03835219045381849,25.0,-39.6108291032149,True
+36,Parked at BMTC bus stop,Parking Violations,2022,8870.0,False,0.08488386748125831,24.0,148.52899971980946,False
+36,Parked at BMTC bus stop,Parking Violations,2023,5499.0,False,0.061104216190917174,15.0,-38.00450958286359,False
+36,Parked at BMTC bus stop,Parking Violations,2024,8811.0,False,0.1062994519865728,17.0,60.22913256955811,False
+36,Parked at BMTC bus stop,Parking Violations,2025,8592.0,False,0.12294659721824737,20.0,-2.4855294518215887,False
+35,Parked at Intersection,Parking Violations,2018,39555.0,False,0.47802550992106874,18.0,,False
+35,Parked at Intersection,Parking Violations,2019,29867.0,False,0.37686429024417756,20.0,-24.492478826949814,False
+35,Parked at Intersection,Parking Violations,2020,13042.0,False,0.15556308600806537,18.0,-56.33307663976965,True
+35,Parked at Intersection,Parking Violations,2021,7214.0,False,0.07752107086966843,21.0,-44.686397791749734,True
+35,Parked at Intersection,Parking Violations,2022,20951.0,False,0.20049626917698343,16.0,190.42140282783478,False
+35,Parked at Intersection,Parking Violations,2023,11040.0,False,0.12267513125072296,12.0,-47.305617870268726,False
+35,Parked at Intersection,Parking Violations,2024,12915.0,False,0.15581176057275992,16.0,16.983695652173903,False
+35,Parked at Intersection,Parking Violations,2025,19077.0,False,0.2729809398431687,16.0,47.71196283391406,False
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2018,1340824.0,False,16.203971086194084,2.0,,False
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2019,1292374.0,False,16.307282627650206,2.0,-3.6134496399229166,False
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2020,1910816.0,False,22.7919363405603,2.0,47.85317562872666,True
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2021,2309563.0,False,24.818380510252844,2.0,20.867890995260673,True
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2022,2608122.0,False,24.959129901122257,2.0,12.927077546704723,False
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2023,1370218.0,False,15.225695017400644,2.0,-47.463423873576474,False
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2024,2097153.0,False,25.300898267165717,2.0,53.052506973342936,False
+33,Pillion Rider- without Helmet,Helmet & Protective Gear,2025,1127924.0,False,16.139946196554288,2.0,-46.21641816310017,False
+26,Racing and trials of speed,Dangerous & Impaired Driving,2018,1235.0,False,0.014925079124068256,37.0,,False
+26,Racing and trials of speed,Dangerous & Impaired Driving,2019,627.0,False,0.007911538151910114,38.0,-49.23076923076923,False
+26,Racing and trials of speed,Dangerous & Impaired Driving,2020,38.0,False,0.00045325849319939306,37.0,-93.93939393939394,True
+26,Racing and trials of speed,Dangerous & Impaired Driving,2021,58.0,False,0.0006232633920766244,36.0,52.63157894736843,True
+26,Racing and trials of speed,Dangerous & Impaired Driving,2022,16.0,False,0.00015311633367532504,39.0,-72.41379310344827,False
+26,Racing and trials of speed,Dangerous & Impaired Driving,2023,,True,,,,False
+26,Racing and trials of speed,Dangerous & Impaired Driving,2024,6.0,False,7.238641606167708e-05,39.0,,False
+26,Racing and trials of speed,Dangerous & Impaired Driving,2025,,True,,,,False
+1,Reckless driving,Dangerous & Impaired Driving,2018,98497.0,False,1.1903445493792315,14.0,,False
+1,Reckless driving,Dangerous & Impaired Driving,2019,52038.0,False,0.6566198123590087,16.0,-47.167934048752755,False
+1,Reckless driving,Dangerous & Impaired Driving,2020,12388.0,False,0.14776226878300214,19.0,-76.19431953572389,True
+1,Reckless driving,Dangerous & Impaired Driving,2021,6666.0,False,0.07163230640659962,22.0,-46.18986115595738,True
+1,Reckless driving,Dangerous & Impaired Driving,2022,11042.0,False,0.10566940977768369,21.0,65.64656465646566,False
+1,Reckless driving,Dangerous & Impaired Driving,2023,3178.0,False,0.035313547745905574,17.0,-71.21898206846586,False
+1,Reckless driving,Dangerous & Impaired Driving,2024,5020.0,False,0.06056330143826983,20.0,57.960981749527996,False
+1,Reckless driving,Dangerous & Impaired Driving,2025,8358.0,False,0.11959819128842082,21.0,66.49402390438246,False
+5,Ref.to go for hire,Commercial & Fare Violations,2018,21493.0,False,0.2597447170960316,25.0,,False
+5,Ref.to go for hire,Commercial & Fare Violations,2019,27344.0,False,0.34502886638888375,22.0,27.222816731028708,False
+5,Ref.to go for hire,Commercial & Fare Violations,2020,11623.0,False,0.1386374596435933,21.0,-57.49341720304271,True
+5,Ref.to go for hire,Commercial & Fare Violations,2021,363.0,False,0.0039007691607554256,34.0,-96.87688204422267,True
+5,Ref.to go for hire,Commercial & Fare Violations,2022,2183.0,False,0.020890809775827163,26.0,501.3774104683195,False
+5,Ref.to go for hire,Commercial & Fare Violations,2023,1537.0,False,0.017078956225757357,24.0,-29.592304168575357,False
+5,Ref.to go for hire,Commercial & Fare Violations,2024,3211.0,False,0.03873879699567419,23.0,108.91346779440467,False
+5,Ref.to go for hire,Commercial & Fare Violations,2025,4669.0,False,0.06681071489897544,25.0,45.40641544690127,False
+32,Rider- without Helmet,Helmet & Protective Gear,2018,1648240.0,False,19.919119364740293,1.0,,False
+32,Rider- without Helmet,Helmet & Protective Gear,2019,2035519.0,False,25.684348050140226,1.0,23.49651749745183,False
+32,Rider- without Helmet,Helmet & Protective Gear,2020,3184367.0,False,37.98266811089136,1.0,56.44005288086233,True
+32,Rider- without Helmet,Helmet & Protective Gear,2021,3900651.0,False,41.9160857511565,1.0,22.49376406676742,True
+32,Rider- without Helmet,Helmet & Protective Gear,2022,4392381.0,False,42.03407967657237,1.0,12.60635724652115,False
+32,Rider- without Helmet,Helmet & Protective Gear,2023,4015729.0,False,44.6222900491245,1.0,-8.575121329411084,False
+32,Rider- without Helmet,Helmet & Protective Gear,2024,3191814.0,False,38.5073293659143,1.0,-20.51719625502617,False
+32,Rider- without Helmet,Helmet & Protective Gear,2025,2033259.0,False,29.094771335355734,1.0,-36.297697798179975,False
+37,Riding on Footpath,Signal & Entry Control,2018,26324.0,False,0.3181277594024071,21.0,,False
+37,Riding on Footpath,Signal & Entry Control,2019,20453.0,False,0.2580776552169339,26.0,-22.302841513447802,False
+37,Riding on Footpath,Signal & Entry Control,2020,8974.0,False,0.10704057152556193,23.0,-56.12379602014374,True
+37,Riding on Footpath,Signal & Entry Control,2021,8422.0,False,0.09050214289774708,19.0,-6.151103186984619,True
+37,Riding on Footpath,Signal & Entry Control,2022,18144.0,False,0.1736339223878186,18.0,115.43576347660887,False
+37,Riding on Footpath,Signal & Entry Control,2023,9547.0,False,0.1060850976495156,13.0,-47.38205467372134,False
+37,Riding on Footpath,Signal & Entry Control,2024,17214.0,False,0.20767662768095158,13.0,80.30795014140568,False
+37,Riding on Footpath,Signal & Entry Control,2025,18887.0,False,0.2702621487035659,18.0,9.718833507610093,False
+11,Shrill horn,Documentation & Equipment,2018,25860.0,False,0.3125202802821094,22.0,,False
+11,Shrill horn,Documentation & Equipment,2019,16332.0,False,0.20607853444496965,27.0,-36.84454756380511,False
+11,Shrill horn,Documentation & Equipment,2020,6118.0,False,0.07297461740510228,25.0,-62.539799167278964,True
+11,Shrill horn,Documentation & Equipment,2021,4715.0,False,0.050667015407608346,23.0,-22.93233082706767,True
+11,Shrill horn,Documentation & Equipment,2022,1372.0,False,0.013129725612659123,31.0,-70.90137857900318,False
+11,Shrill horn,Documentation & Equipment,2023,,True,,,,False
+11,Shrill horn,Documentation & Equipment,2024,4340.0,False,0.05235950761794643,21.0,,False
+11,Shrill horn,Documentation & Equipment,2025,,True,,,,False
+25,Triple riding,Dangerous & Impaired Driving,2018,79061.0,False,0.9554588507108991,16.0,,False
+25,Triple riding,Dangerous & Impaired Driving,2019,84276.0,False,1.0634015778155927,13.0,6.596172575606185,False
+25,Triple riding,Dangerous & Impaired Driving,2020,93966.0,False,1.1208128308414256,9.0,11.49793535526129,True
+25,Triple riding,Dangerous & Impaired Driving,2021,112773.0,False,1.2118496985285718,9.0,20.014686163080263,True
+25,Triple riding,Dangerous & Impaired Driving,2022,162617.0,False,1.5562074270800208,7.0,44.19852269603539,False
+25,Triple riding,Dangerous & Impaired Driving,2023,117738.0,False,1.30829027202877,7.0,-27.597975611405946,False
+25,Triple riding,Dangerous & Impaired Driving,2024,159479.0,False,1.9240188745167,8.0,35.45244525981417,False
+25,Triple riding,Dangerous & Impaired Driving,2025,110917.0,False,1.5871587201648447,10.0,-30.450404128443243,False
+8,Use of horn at prohibited places,Documentation & Equipment,2018,220.0,False,0.002658718548417017,38.0,,False
+8,Use of horn at prohibited places,Documentation & Equipment,2019,2156.0,False,0.027204587329375123,34.0,880.0000000000001,False
+8,Use of horn at prohibited places,Documentation & Equipment,2020,17.0,False,0.00020277353643130745,38.0,-99.21150278293135,True
+8,Use of horn at prohibited places,Documentation & Equipment,2021,23.0,False,0.0002471561727200407,40.0,35.29411764705883,True
+8,Use of horn at prohibited places,Documentation & Equipment,2022,18.0,False,0.00017225587538474067,38.0,-21.739130434782606,False
+8,Use of horn at prohibited places,Documentation & Equipment,2023,,True,,,,False
+8,Use of horn at prohibited places,Documentation & Equipment,2024,6.0,False,7.238641606167708e-05,39.0,,False
+8,Use of horn at prohibited places,Documentation & Equipment,2025,,True,,,,False
+27,Using Mobile phone,Dangerous & Impaired Driving,2018,269225.0,False,3.253606823625325,10.0,,False
+27,Using Mobile phone,Dangerous & Impaired Driving,2019,236867.0,False,2.988807507860435,7.0,-12.018943263069925,False
+27,Using Mobile phone,Dangerous & Impaired Driving,2020,223335.0,False,2.663907515228591,8.0,-5.712910620728085,True
+27,Using Mobile phone,Dangerous & Impaired Driving,2021,138608.0,False,1.4894705560164958,7.0,-37.93717957328676,True
+27,Using Mobile phone,Dangerous & Impaired Driving,2022,157127.0,False,1.503669385087675,8.0,13.36070068105737,False
+27,Using Mobile phone,Dangerous & Impaired Driving,2023,61306.0,False,0.6812247822877556,10.0,-60.98315375460614,False
+27,Using Mobile phone,Dangerous & Impaired Driving,2024,93410.0,False,1.1269358540535428,10.0,52.36681564610315,False
+27,Using Mobile phone,Dangerous & Impaired Driving,2025,53476.0,False,0.765210920954725,11.0,-42.751311422759876,False
+30,Violating Permit condition,Documentation & Equipment,2018,1389.0,False,0.016786182107960165,36.0,,False
+30,Violating Permit condition,Documentation & Equipment,2019,1054.0,False,0.0132994596684422,37.0,-24.118070554355654,False
+30,Violating Permit condition,Documentation & Equipment,2020,120.0,False,0.0014313426101033465,36.0,-88.61480075901328,True
+30,Violating Permit condition,Documentation & Equipment,2021,54.0,False,0.0005802797098644434,37.0,-55.00000000000001,True
+30,Violating Permit condition,Documentation & Equipment,2022,155.0,False,0.0014833144824797112,36.0,187.037037037037,False
+30,Violating Permit condition,Documentation & Equipment,2023,,True,,,,False
+30,Violating Permit condition,Documentation & Equipment,2024,26.0,False,0.0003136744696006007,36.0,,False
+30,Violating Permit condition,Documentation & Equipment,2025,,True,,,,False
+7,Without Display card,Documentation & Equipment,2018,2755.0,False,0.03329440727676764,35.0,,False
+7,Without Display card,Documentation & Equipment,2019,1992.0,False,0.025135221688365142,35.0,-27.695099818511792,False
+7,Without Display card,Documentation & Equipment,2020,359.0,False,0.004282099975225845,34.0,-81.97791164658635,True
+7,Without Display card,Documentation & Equipment,2021,49.0,False,0.0005265501070992172,38.0,-86.35097493036213,True
+7,Without Display card,Documentation & Equipment,2022,7.0,False,6.698839598295471e-05,40.0,-85.71428571428572,False
+7,Without Display card,Documentation & Equipment,2023,,True,,,,False
+7,Without Display card,Documentation & Equipment,2024,19.0,False,0.00022922365086197746,37.0,,False
+7,Without Display card,Documentation & Equipment,2025,,True,,,,False
+13,Without Driving license,Documentation & Equipment,2018,124622.0,False,1.5060673770037523,13.0,,False
+13,Without Driving license,Documentation & Equipment,2019,79920.0,False,1.0084372074970593,14.0,-35.87007109499125,False
+13,Without Driving license,Documentation & Equipment,2020,20646.0,False,0.24626249606828077,17.0,-74.16666666666667,True
+13,Without Driving license,Documentation & Equipment,2021,10421.0,False,0.11198323808328453,17.0,-49.5253317833963,True
+13,Without Driving license,Documentation & Equipment,2022,25244.0,False,0.24157929545624407,15.0,142.24162748296706,False
+13,Without Driving license,Documentation & Equipment,2023,4033.0,False,0.0448142032911382,16.0,-84.02392647757884,False
+13,Without Driving license,Documentation & Equipment,2024,13298.0,False,0.16043242679803033,15.0,229.72972972972974,False
+13,Without Driving license,Documentation & Equipment,2025,21612.0,False,0.30925533741628985,15.0,62.52067980147391,False
+23,Without Insurance certificate,Documentation & Equipment,2018,13155.0,False,0.15897928411102663,28.0,,False
+23,Without Insurance certificate,Documentation & Equipment,2019,8669.0,False,0.10938616306046056,28.0,-34.101102242493354,False
+23,Without Insurance certificate,Documentation & Equipment,2020,2329.0,False,0.027779974491089116,29.0,-73.13415618871842,True
+23,Without Insurance certificate,Documentation & Equipment,2021,1274.0,False,0.01369030278457965,29.0,-45.29841133533705,True
+23,Without Insurance certificate,Documentation & Equipment,2022,1184.0,False,0.011330608691974053,32.0,-7.064364207221352,False
+23,Without Insurance certificate,Documentation & Equipment,2023,,True,,,,False
+23,Without Insurance certificate,Documentation & Equipment,2024,519.0,False,0.006261424989335068,33.0,,False
+23,Without Insurance certificate,Documentation & Equipment,2025,,True,,,,False
+28,Without Safety belt,Helmet & Protective Gear,2018,198278.0,False,2.3962063470137696,12.0,,False
+28,Without Safety belt,Helmet & Protective Gear,2019,156592.0,False,1.9758908808355795,11.0,-21.024016784514675,False
+28,Without Safety belt,Helmet & Protective Gear,2020,308145.0,False,3.675508904919131,6.0,96.78208337590681,True
+28,Without Safety belt,Helmet & Protective Gear,2021,136519.0,False,1.4670223279811843,8.0,-55.69650651479012,True
+28,Without Safety belt,Helmet & Protective Gear,2022,122929.0,False,1.176402361398377,10.0,-9.954658325947307,False
+28,Without Safety belt,Helmet & Protective Gear,2023,804489.0,False,8.93938348412707,5.0,554.4338601957227,False
+28,Without Safety belt,Helmet & Protective Gear,2024,421816.0,False,5.08895807957873,5.0,-47.567213473397395,False
+28,Without Safety belt,Helmet & Protective Gear,2025,759183.0,False,10.863473756510789,4.0,79.9796593775485,False
+21,Without Uniform,Documentation & Equipment,2018,398975.0,False,4.821646512975816,7.0,,False
+21,Without Uniform,Documentation & Equipment,2019,209765.0,False,2.6468322176003585,9.0,-47.424024061658,False
+21,Without Uniform,Documentation & Equipment,2020,9576.0,False,0.11422114028624705,22.0,-95.4348914261197,True
+21,Without Uniform,Documentation & Equipment,2021,7311.0,False,0.07856342516331381,20.0,-23.65288220551378,True
+21,Without Uniform,Documentation & Equipment,2022,9194.0,False,0.08798447323818366,23.0,25.755710573109013,False
+21,Without Uniform,Documentation & Equipment,2023,2947.0,False,0.03274670396701817,18.0,-67.94648683924298,False
+21,Without Uniform,Documentation & Equipment,2024,8342.0,False,0.10064124713108505,19.0,183.06752629793007,False
+21,Without Uniform,Documentation & Equipment,2025,13326.0,False,0.190687424875508,19.0,59.74586430112683,False
+17,Wrong parking,Parking Violations,2018,1144778.0,False,13.834738647362435,3.0,,False
+17,Wrong parking,Parking Violations,2019,1084381.0,False,13.682809653439298,3.0,-5.275870081360756,False
+17,Wrong parking,Parking Violations,2020,728239.0,False,8.686329258658757,4.0,-32.84288455810274,True
+17,Wrong parking,Parking Violations,2021,725929.0,False,7.800775361151585,4.0,-0.31720355542617096,True
+17,Wrong parking,Parking Violations,2022,1207651.0,False,11.556943342458748,3.0,66.35938225363638,False
+17,Wrong parking,Parking Violations,2023,1130855.0,False,12.565922604215245,3.0,-6.359121964872305,False
+17,Wrong parking,Parking Violations,2024,973071.0,False,11.739520377258698,3.0,-13.952628763192454,False
+17,Wrong parking,Parking Violations,2025,1116278.0,False,15.97329860912369,3.0,14.717014483013058,False
+34,Zig Zag Driving,Dangerous & Impaired Driving,2018,7952.0,False,0.09610059044096418,30.0,,False
+34,Zig Zag Driving,Dangerous & Impaired Driving,2019,5240.0,False,0.0661187558469043,31.0,-34.10462776659959,False
+34,Zig Zag Driving,Dangerous & Impaired Driving,2020,814.0,False,0.009709274038534367,33.0,-84.46564885496184,True
+34,Zig Zag Driving,Dangerous & Impaired Driving,2021,867.0,False,0.009316713119490231,30.0,6.511056511056501,True
+34,Zig Zag Driving,Dangerous & Impaired Driving,2022,872.0,False,0.008344840185305215,33.0,0.5767012687427853,False
+34,Zig Zag Driving,Dangerous & Impaired Driving,2023,83.0,False,0.0009222858599465585,27.0,-90.48165137614679,False
+34,Zig Zag Driving,Dangerous & Impaired Driving,2024,187.0,False,0.002256043300588936,34.0,125.30120481927712,False
+34,Zig Zag Driving,Dangerous & Impaired Driving,2025,2052.0,False,0.029362944307709922,27.0,997.3262032085561,False

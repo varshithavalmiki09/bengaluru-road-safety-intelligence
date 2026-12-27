@@ -1,0 +1,41 @@
+sr_no,offence_type,2018,2019,2020,2021,2022,2023,2024,2025,offence_category,row_sum_2018_2025,years_reported
+1,Reckless driving,98497.0,52038.0,12388.0,6666,11042,3178.0,5020,8358.0,Dangerous & Impaired Driving,197187.0,8
+2,Over speeding,90942.0,61531.0,59071.0,55482,50095,2274.0,40890,40439.0,Dangerous & Impaired Driving,400724.0,8
+3,Carrying excess passenger,21574.0,28322.0,23107.0,27128,16218,1835.0,3801,19010.0,Loading & Passenger Violations,140995.0,8
+4,Drunken driving,53092.0,40602.0,5343.0,4144,26371,7053.0,23608,38919.0,Dangerous & Impaired Driving,199132.0,8
+5,Ref.to go for hire,21493.0,27344.0,11623.0,363,2183,1537.0,3211,4669.0,Commercial & Fare Violations,72423.0,8
+6,Demanding.excess fare,18235.0,23002.0,11808.0,644,2179,1599.0,3168,4023.0,Commercial & Fare Violations,64658.0,8
+7,Without Display card,2755.0,1992.0,359.0,49,7,,19,,Documentation & Equipment,5181.0,6
+8,Use of horn at prohibited places,220.0,2156.0,17.0,23,18,,6,,Documentation & Equipment,2440.0,6
+9,Defective silencer,9519.0,5338.0,2586.0,2501,1423,296.0,1630,5080.0,Documentation & Equipment,28373.0,8
+10,Free Wheeling,79.0,38.0,11.0,25,85,,11,,Dangerous & Impaired Driving,249.0,6
+11,Shrill horn,25860.0,16332.0,6118.0,4715,1372,,4340,,Documentation & Equipment,58737.0,6
+12,Black film,26858.0,23183.0,28197.0,9218,6964,,2263,,Documentation & Equipment,96683.0,6
+13,Without Driving license,124622.0,79920.0,20646.0,10421,25244,4033.0,13298,21612.0,Documentation & Equipment,299796.0,8
+14,Jumping traffic signal,636825.0,1062078.0,890466.0,822529,420541,1088276.0,680900,662447.0,Signal & Entry Control,6264062.0,8
+15,Lane discipline,387668.0,184766.0,61829.0,21762,15580,,1522,,Signal & Entry Control,673127.0,6
+16,Over taking by left,4154.0,43469.0,133.0,89,385,,32,,Signal & Entry Control,48262.0,6
+17,Wrong parking,1144778.0,1084381.0,728239.0,725929,1207651,1130855.0,973071,1116278.0,Parking Violations,8111182.0,8
+18,Def. reg. no. plate,487741.0,288568.0,253425.0,456521,388488,114103.0,184502,150861.0,Documentation & Equipment,2324209.0,8
+19,No Entry,443084.0,386389.0,353951.0,366595,499010,144290.0,186951,302962.0,Signal & Entry Control,2683232.0,8
+20,HTV prohibited,7900.0,4377.0,1165.0,764,9413,1966.0,809,23682.0,Signal & Entry Control,50076.0,8
+21,Without Uniform,398975.0,209765.0,9576.0,7311,9194,2947.0,8342,13326.0,Documentation & Equipment,659436.0,8
+22,Footpath parking,33468.0,42567.0,45455.0,74851,153983,78238.0,117416,128821.0,Parking Violations,674799.0,8
+23,Without Insurance certificate,13155.0,8669.0,2329.0,1274,1184,,519,,Documentation & Equipment,27130.0,6
+24,Dazzling head light,7588.0,1280.0,1354.0,727,473,,8348,,Documentation & Equipment,19770.0,6
+25,Triple riding,79061.0,84276.0,93966.0,112773,162617,117738.0,159479,110917.0,Dangerous & Impaired Driving,920827.0,8
+26,Racing and trials of speed,1235.0,627.0,38.0,58,16,,6,,Dangerous & Impaired Driving,1980.0,6
+27,Using Mobile phone,269225.0,236867.0,223335.0,138608,157127,61306.0,93410,53476.0,Dangerous & Impaired Driving,1233354.0,8
+28,Without Safety belt,198278.0,156592.0,308145.0,136519,122929,804489.0,421816,759183.0,Helmet & Protective Gear,2907951.0,8
+29,Carrying lengthy material,353416.0,234262.0,42744.0,29147,20231,1465.0,2504,7328.0,Loading & Passenger Violations,691097.0,8
+30,Violating Permit condition,1389.0,1054.0,120.0,54,155,,26,,Documentation & Equipment,2798.0,6
+31,Carrying Excess school children,5043.0,2388.0,917.0,1750,1906,,918,,Loading & Passenger Violations,12922.0,6
+32,Rider- without Helmet,1648240.0,2035519.0,3184367.0,3900651,4392381,4015729.0,3191814,2033259.0,Helmet & Protective Gear,24401960.0,8
+33,Pillion Rider- without Helmet,1340824.0,1292374.0,1910816.0,2309563,2608122,1370218.0,2097153,1127924.0,Helmet & Protective Gear,14056994.0,8
+34,Zig Zag Driving,7952.0,5240.0,814.0,867,872,83.0,187,2052.0,Dangerous & Impaired Driving,18067.0,8
+35,Parked at Intersection,39555.0,29867.0,13042.0,7214,20951,11040.0,12915,19077.0,Parking Violations,153661.0,8
+36,Parked at BMTC bus stop,18562.0,8384.0,5910.0,3569,8870,5499.0,8811,8592.0,Parking Violations,68197.0,8
+37,Riding on Footpath,26324.0,20453.0,8974.0,8422,18144,9547.0,17214,18887.0,Signal & Entry Control,127965.0,8
+38,Carrying excess passenger in goods vehicles,,,,20794,57946,1819.0,2619,6076.0,Loading & Passenger Violations,89254.0,5
+39,Not produced documents,21962.0,23785.0,8114.0,2457,1924,,534,,Documentation & Equipment,58776.0,6
+40,Others,204515.0,115339.0,53239.0,33680,26277,17966.0,15765,301142.0,Other Offences,767923.0,8
