@@ -39,8 +39,8 @@ jobs:
 
       - name: Run full test suite (when data artifacts are present)
         if: steps.check_data.outputs.has_data == 'true'
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Run data-independent unit checks (when datasets are absent)
         if: steps.check_data.outputs.has_data == 'false'
-        run: pytest -v -k "missing_file or uploaded_geo_csv or coordinate_validation"
+        run: python -m pytest -v -k "missing_file or uploaded_geo_csv or coordinate_validation"
